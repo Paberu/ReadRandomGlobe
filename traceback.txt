@@ -1,0 +1,102 @@
+(.venv) PS C:\Users\paberu\Documents\GitHub\ReadRandomGlobe> python sources.py RU
+Traceback (most recent call last):
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\sources.py", line 92, in <module>
+    found = fetch_books_by_birth_country(code)
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\sources.py", line 58, in fetch_books_by_birth_country
+    response = requests.get(
+        WIKIDATA_ENDPOINT,
+    ...<2 lines>...
+        timeout=TIMEOUT_SEC,
+    )
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\urllib3\connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\urllib3\connectionpool.py", line 499, in _make_request
+    conn.request(
+    ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<6 lines>...
+        enforce_content_length=enforce_content_length,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\urllib3\connection.py", line 566, in request
+    self.putheader(header, value)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\urllib3\connection.py", line 480, in putheader
+    super().putheader(header, *values)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\paberu\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1331, in putheader
+    values[i] = one_value.encode('latin-1')
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+UnicodeEncodeError: 'latin-1' codec can't encode characters in position 21-27: ordinal not in range(256)
+(.venv) PS C:\Users\paberu\Documents\GitHub\ReadRandomGlobe> python sources.py EN
+Traceback (most recent call last):
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\sources.py", line 92, in <module>
+    found = fetch_books_by_birth_country(code)
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\sources.py", line 58, in fetch_books_by_birth_country
+    response = requests.get(
+        WIKIDATA_ENDPOINT,
+    ...<2 lines>...
+        timeout=TIMEOUT_SEC,
+    )
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\urllib3\connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\urllib3\connectionpool.py", line 499, in _make_request
+    conn.request(
+    ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<6 lines>...
+        enforce_content_length=enforce_content_length,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\urllib3\connection.py", line 566, in request
+    self.putheader(header, value)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\paberu\Documents\GitHub\ReadRandomGlobe\.venv\Lib\site-packages\urllib3\connection.py", line 480, in putheader
+    super().putheader(header, *values)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\paberu\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1331, in putheader
+    values[i] = one_value.encode('latin-1')
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+UnicodeEncodeError: 'latin-1' codec can't encode characters in position 21-27: ordinal not in range(256)
