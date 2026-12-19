@@ -1,0 +1,614 @@
+[
+ {
+  "qid": "Q5474568",
+  "title_ru": "Основы геополитики",
+  "title_orig": "Foundations of Geopolitics",
+  "author_qid": "Q438839",
+  "author": "Александр Гельевич Дугин",
+  "year": 1997,
+  "sitelinks": 24,
+  "reason": "author",
+  "genres": [
+   "Q35760"
+  ]
+ },
+ {
+  "qid": "Q21996841",
+  "title_ru": "Зулейха открывает глаза",
+  "title_orig": "Zuleikha",
+  "author_qid": "Q21130661",
+  "author": "Гузель Шамилевна Яхина",
+  "year": 2015,
+  "sitelinks": 17,
+  "reason": "author",
+  "genres": [
+   "Q223945"
+  ]
+ },
+ {
+  "qid": "Q17060543",
+  "title_ru": "Четвёртая политическая теория",
+  "title_orig": "The Fourth Political Theory",
+  "author_qid": "Q438839",
+  "author": "Александр Гельевич Дугин",
+  "year": 2009,
+  "sitelinks": 12,
+  "reason": "author",
+  "genres": [
+   "Q35760"
+  ]
+ },
+ {
+  "qid": "Q8050482",
+  "title_ru": "Зияющие высоты",
+  "title_orig": "Yawning Heights",
+  "author_qid": "Q449538",
+  "author": "Александр Александрович Зиновьев",
+  "year": 1976,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": [
+   "Q128758",
+   "Q15062348",
+   "Q9326077"
+  ]
+ },
+ {
+  "qid": "Q18121635",
+  "title_ru": "Мой Дагестан",
+  "title_orig": "My Dagestan",
+  "author_qid": "Q36878",
+  "author": "Расул Гамзатович Гамзатов",
+  "year": null,
+  "sitelinks": 7,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4142541",
+  "title_ru": "Голубое сало",
+  "title_orig": "Blue Lard",
+  "author_qid": "Q319839",
+  "author": "Владимир Георгиевич Сорокин",
+  "year": 1999,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q16647440",
+  "title_ru": "Дядя Фёдор, пёс и кот",
+  "title_orig": "Uncle Fyodor, His Dog, and His Cat",
+  "author_qid": "Q18066",
+  "author": "Эдуард Успенский",
+  "year": 1973,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": [
+   "Q12799318",
+   "Q699"
+  ]
+ },
+ {
+  "qid": "Q18244402",
+  "title_ru": "Крокодил Гена и его друзья",
+  "title_orig": "Crocodile Gena and His Friends",
+  "author_qid": "Q18066",
+  "author": "Эдуард Успенский",
+  "year": 1966,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q18117395",
+  "title_ru": "Обитель",
+  "title_orig": "The Monastery (Prilepin novel)",
+  "author_qid": "Q1530559",
+  "author": "Zakhar Prilepin",
+  "year": 2014,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": [
+   "Q1196408"
+  ]
+ },
+ {
+  "qid": "Q16508504",
+  "title_ru": "Муравей в стеклянной банке. Чеченские дневники 1994-2004 гг.",
+  "title_orig": "Ant in a glass jar. Chechen diaries 1994-2004",
+  "author_qid": "Q4179607",
+  "author": "Жеребцова, Полина Викторовна",
+  "year": 2014,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q20968007",
+  "title_ru": "Тонкая серебристая нить",
+  "title_orig": "Thin Silver Thread",
+  "author_qid": "Q4179607",
+  "author": "Жеребцова, Полина Викторовна",
+  "year": 2015,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q105987648",
+  "title_ru": "Эшелон на Самарканд",
+  "title_orig": "Эшелон на Самарканд",
+  "author_qid": "Q21130661",
+  "author": "Гузель Шамилевна Яхина",
+  "year": 2021,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q30887677",
+  "title_ru": "Манарага",
+  "title_orig": "Manaraga",
+  "author_qid": "Q319839",
+  "author": "Владимир Георгиевич Сорокин",
+  "year": null,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7759074",
+  "title_ru": "Очередь (Сорокин)",
+  "title_orig": "The Queue",
+  "author_qid": "Q319839",
+  "author": "Владимир Георгиевич Сорокин",
+  "year": 1985,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q16272285",
+  "title_ru": "Теллурия",
+  "title_orig": "Telluria",
+  "author_qid": "Q319839",
+  "author": "Владимир Георгиевич Сорокин",
+  "year": 2013,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": [
+   "Q180774"
+  ]
+ },
+ {
+  "qid": "Q4074299",
+  "title_ru": "Бабий Яр (поэма)",
+  "title_orig": "Babi Yar",
+  "author_qid": "Q297736",
+  "author": "Евгений Александрович Евтушенко",
+  "year": 1961,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": [
+   "Q1782649",
+   "Q482"
+  ]
+ },
+ {
+  "qid": "Q14755380",
+  "title_ru": "Патологии",
+  "title_orig": "The Pathologies",
+  "author_qid": "Q1530559",
+  "author": "Zakhar Prilepin",
+  "year": 2005,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4082414",
+  "title_ru": "Белое на чёрном",
+  "title_orig": "Белое на чёрном",
+  "author_qid": "Q516843",
+  "author": "Рубен Гальего",
+  "year": 2005,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4971781",
+  "title_ru": "Путь Бро",
+  "title_orig": "Bro",
+  "author_qid": "Q319839",
+  "author": "Владимир Георгиевич Сорокин",
+  "year": 2004,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q19915515",
+  "title_ru": "Норма",
+  "title_orig": "Norma",
+  "author_qid": "Q319839",
+  "author": "Владимир Георгиевич Сорокин",
+  "year": 1983,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q15042127",
+  "title_ru": "Грех",
+  "title_orig": "Sin",
+  "author_qid": "Q1530559",
+  "author": "Zakhar Prilepin",
+  "year": 2007,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q48949233",
+  "title_ru": "45-я параллель",
+  "title_orig": "45th Parallel",
+  "author_qid": "Q4179607",
+  "author": "Жеребцова, Полина Викторовна",
+  "year": null,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q18025655",
+  "title_ru": "Время ночь",
+  "title_orig": "The Time: Night",
+  "author_qid": "Q183382",
+  "author": "Людмила Стефановна Петрушевская",
+  "year": 1992,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4363234",
+  "title_ru": "Пир (Сорокин)",
+  "title_orig": "Пир (Сорокин)",
+  "author_qid": "Q319839",
+  "author": "Владимир Георгиевич Сорокин",
+  "year": null,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q60811948",
+  "title_ru": "Сердца четырёх",
+  "title_orig": "Their Four Hearts",
+  "author_qid": "Q319839",
+  "author": "Владимир Георгиевич Сорокин",
+  "year": null,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q16386226",
+  "title_ru": "Лёд",
+  "title_orig": "Ice",
+  "author_qid": "Q319839",
+  "author": "Владимир Георгиевич Сорокин",
+  "year": 2002,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q107012688",
+  "title_ru": "Доктор Гарин",
+  "title_orig": "Doctor Garin",
+  "author_qid": "Q319839",
+  "author": "Владимир Георгиевич Сорокин",
+  "year": 2021,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4429474",
+  "title_ru": "Сослуживцы (пьеса)",
+  "title_orig": "Сослуживцы (пьеса)",
+  "author_qid": "Q381944",
+  "author": "Эльдар Александрович Рязанов",
+  "year": null,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4315464",
+  "title_ru": "Не умирай прежде смерти",
+  "title_orig": "Не умирай прежде смерти",
+  "author_qid": "Q297736",
+  "author": "Евгений Александрович Евтушенко",
+  "year": 1993,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q97314818",
+  "title_ru": "Некоторые не попадут в ад",
+  "title_orig": "Некоторые не попадут в ад",
+  "author_qid": "Q1530559",
+  "author": "Zakhar Prilepin",
+  "year": 2019,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q1695305",
+  "title_ru": "Околоноля",
+  "title_orig": "Околоноля",
+  "author_qid": "Q548164",
+  "author": "Владислав Юрьевич Сурков",
+  "year": 2009,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q28667169",
+  "title_ru": "Ослиная порода",
+  "title_orig": "Donkey Breed",
+  "author_qid": "Q4179607",
+  "author": "Жеребцова, Полина Викторовна",
+  "year": null,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3202699",
+  "title_ru": "Светлое будущее",
+  "title_orig": "The Radiant Future",
+  "author_qid": "Q449538",
+  "author": "Александр Александрович Зиновьев",
+  "year": 1978,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4201332",
+  "title_ru": "Инсайдер",
+  "title_orig": "The Insider",
+  "author_qid": "Q2627391",
+  "author": "Юлия Леонидовна Латынина",
+  "year": 1999,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q16537032",
+  "title_ru": "Бизнес Крокодила Гены",
+  "title_orig": "Бизнес Крокодила Гены",
+  "author_qid": "Q18066",
+  "author": "Эдуард Успенский",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q142394147",
+  "title_ru": "Карьера",
+  "title_orig": "Карьера",
+  "author_qid": "Q297736",
+  "author": "Евгений Александрович Евтушенко",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3795220",
+  "title_ru": "Ягодные места",
+  "title_orig": "Ягодные места",
+  "author_qid": "Q297736",
+  "author": "Евгений Александрович Евтушенко",
+  "year": 1981,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q55659549",
+  "title_ru": "Танки идут по Праге",
+  "title_orig": "Танки идут по Праге",
+  "author_qid": "Q297736",
+  "author": "Евгений Александрович Евтушенко",
+  "year": 1989,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q64595660",
+  "title_ru": "Любовь по-португальски",
+  "title_orig": "Любовь по-португальски",
+  "author_qid": "Q297736",
+  "author": "Евгений Александрович Евтушенко",
+  "year": 1967,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q131563862",
+  "title_ru": "Со мною вот что происходит…",
+  "title_orig": "Со мною вот что происходит…",
+  "author_qid": "Q297736",
+  "author": "Евгений Александрович Евтушенко",
+  "year": 1957,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q124528451",
+  "title_ru": null,
+  "title_orig": "There Once Lived a Woman Who Tried to Kill Her Neighbor's Baby",
+  "author_qid": "Q183382",
+  "author": "Людмила Стефановна Петрушевская",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q142281396",
+  "title_ru": "Эйзен",
+  "title_orig": "Эйзен",
+  "author_qid": "Q21130661",
+  "author": "Гузель Шамилевна Яхина",
+  "year": 2025,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q192239",
+   "Q27801",
+   "Q4914883"
+  ]
+ },
+ {
+  "qid": "Q60372638",
+  "title_ru": "Иди на Голгофу",
+  "title_orig": "Go to Golgotha",
+  "author_qid": "Q449538",
+  "author": "Александр Александрович Зиновьев",
+  "year": 1985,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4321761",
+  "title_ru": "Ниязбек",
+  "title_orig": "Ниязбек",
+  "author_qid": "Q2627391",
+  "author": "Юлия Леонидовна Латынина",
+  "year": 2005,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q110997467",
+  "title_ru": "Под кожей статуи Свободы",
+  "title_orig": "Under the Skin of the Statue of Liberty",
+  "author_qid": "Q297736",
+  "author": "Евгений Александрович Евтушенко",
+  "year": 1972,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q106832631",
+  "title_ru": null,
+  "title_orig": "Soviet rock: 25 years in the underground + 5 years of freedom",
+  "author_qid": "Q438839",
+  "author": "Александр Гельевич Дугин",
+  "year": 1990,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": [
+   "Q213051"
+  ]
+ },
+ {
+  "qid": "Q134989663",
+  "title_ru": null,
+  "title_orig": "There Once Lived a Woman Who Tried to Kill Her Neighbor's Baby: Scary Fairy Tales",
+  "author_qid": "Q183382",
+  "author": "Людмила Стефановна Петрушевская",
+  "year": 2011,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q140075180",
+  "title_ru": "Нас украли. История преступлений",
+  "title_orig": "Нас украли. История преступлений",
+  "author_qid": "Q183382",
+  "author": "Людмила Стефановна Петрушевская",
+  "year": 2017,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": [
+   "Q186424"
+  ]
+ },
+ {
+  "qid": "Q4157194",
+  "title_ru": "Дело о лазоревом письме",
+  "title_orig": "Дело о лазоревом письме",
+  "author_qid": "Q2627391",
+  "author": "Юлия Леонидовна Латынина",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4366393",
+  "title_ru": "Повесть о Золотом Государе",
+  "title_orig": "Повесть о Золотом Государе",
+  "author_qid": "Q2627391",
+  "author": "Юлия Леонидовна Латынина",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": [
+   "Q9326077"
+  ]
+ },
+ {
+  "qid": "Q4366401",
+  "title_ru": "Повесть о государыне Кассии",
+  "title_orig": "Повесть о государыне Кассии",
+  "author_qid": "Q2627391",
+  "author": "Юлия Леонидовна Латынина",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": [
+   "Q9326077"
+  ]
+ },
+ {
+  "qid": "Q56075995",
+  "title_ru": "Дело о пропавшем боге",
+  "title_orig": "Дело о пропавшем боге",
+  "author_qid": "Q2627391",
+  "author": "Юлия Леонидовна Латынина",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ }
+]

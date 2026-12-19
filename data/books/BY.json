@@ -1,0 +1,62 @@
+[
+ {
+  "qid": "Q66726040",
+  "title_ru": "Собаки Европы",
+  "title_orig": "Собаки Европы",
+  "author_qid": "Q1356523",
+  "author": "Ольгерд Иванович Бахаревич",
+  "year": 2017,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q6509971",
+  "title_ru": "Подземелья Ромула",
+  "title_orig": "Подземелья Ромула",
+  "author_qid": "Q3920087",
+  "author": "Людмила Ивановна Рублевская",
+  "year": 2011,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": [
+   "Q186424",
+   "Q676"
+  ]
+ },
+ {
+  "qid": "Q97172055",
+  "title_ru": "Красный крест",
+  "title_orig": "Red Crosses",
+  "author_qid": "Q28099765",
+  "author": "Саша Филипенко",
+  "year": 2017,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q107392556",
+  "title_ru": "Рыцарь Янка и королевна Милана",
+  "title_orig": "Рыцарь Янка и королевна Милана",
+  "author_qid": "Q13028258",
+  "author": "Грушецкий, Олег Леонидович",
+  "year": 2021,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q9719456",
+  "title_ru": null,
+  "title_orig": "Belarusalim",
+  "author_qid": "Q2995758",
+  "author": "Павел Константинович Северинец",
+  "year": 2017,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ }
+]

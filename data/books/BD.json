@@ -1,0 +1,108 @@
+[
+ {
+  "qid": "Q131359234",
+  "title_ru": null,
+  "title_orig": "Militancy in the name of Islam",
+  "author_qid": "Q108120939",
+  "author": "Khandaker Abdullah Jahangir",
+  "year": 2006,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7771450",
+  "title_ru": null,
+  "title_orig": "The Unfinished Memoirs",
+  "author_qid": "Q191375",
+  "author": "Муджибур Рахман",
+  "year": null,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": [
+   "Q4184"
+  ]
+ },
+ {
+  "qid": "Q43306721",
+  "title_ru": null,
+  "title_orig": "Karagarer Rojnamcha",
+  "author_qid": "Q191375",
+  "author": "Муджибур Рахман",
+  "year": null,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q112983"
+  ]
+ },
+ {
+  "qid": "Q132201391",
+  "title_ru": null,
+  "title_orig": "Nishiddho Sompadokiyo",
+  "author_qid": "Q5701463",
+  "author": "Helal Hafiz",
+  "year": null,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q6720929",
+  "title_ru": null,
+  "title_orig": "Maa",
+  "author_qid": "Q3250173",
+  "author": "Анисул Хак",
+  "year": 2004,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q1196408",
+   "Q21803247"
+  ]
+ },
+ {
+  "qid": "Q111938767",
+  "title_ru": "Руководство Хани и Ишу по фальшивым встречам",
+  "title_orig": "Hani and Ishu's Guide to Fake Dating",
+  "author_qid": "Q110754788",
+  "author": "Adiba Jaigirdar",
+  "year": null,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q84360542",
+  "title_ru": null,
+  "title_orig": "The New China as I Saw",
+  "author_qid": "Q191375",
+  "author": "Муджибур Рахман",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q110904196",
+  "title_ru": null,
+  "title_orig": "The Henna Wars",
+  "author_qid": "Q110754788",
+  "author": "Adiba Jaigirdar",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q131373033",
+  "title_ru": null,
+  "title_orig": "Rani Choudhury Must Die",
+  "author_qid": "Q110754788",
+  "author": "Adiba Jaigirdar",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ }
+]

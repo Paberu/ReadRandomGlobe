@@ -1,0 +1,1524 @@
+[
+ {
+  "qid": "Q819101",
+  "title_ru": "Книжный вор",
+  "title_orig": "The Book Thief",
+  "author_qid": "Q61522",
+  "author": "Маркус Зузак",
+  "year": 2005,
+  "sitelinks": 36,
+  "reason": "author",
+  "genres": [
+   "Q111984153",
+   "Q136472",
+   "Q140048381"
+  ]
+ },
+ {
+  "qid": "Q606465",
+  "title_ru": "Поющие в терновнике",
+  "title_orig": "The Thorn Birds",
+  "author_qid": "Q228801",
+  "author": "Колин Маккалоу",
+  "year": 1977,
+  "sitelinks": 34,
+  "reason": "author",
+  "genres": [
+   "Q1196408"
+  ]
+ },
+ {
+  "qid": "Q1975638",
+  "title_ru": "Список Шиндлера",
+  "title_orig": "Schindler's Ark",
+  "author_qid": "Q298334",
+  "author": "Томас Кенилли",
+  "year": 1982,
+  "sitelinks": 23,
+  "reason": "author",
+  "genres": [
+   "Q4914883"
+  ]
+ },
+ {
+  "qid": "Q641423",
+  "title_ru": null,
+  "title_orig": "The Secret",
+  "author_qid": "Q238378",
+  "author": "Ронда Берн",
+  "year": 2006,
+  "sitelinks": 21,
+  "reason": "author",
+  "genres": [
+   "Q6498453"
+  ]
+ },
+ {
+  "qid": "Q7733656",
+  "title_ru": null,
+  "title_orig": "The Female Eunuch",
+  "author_qid": "Q103591",
+  "author": "Жермен Грир",
+  "year": 1970,
+  "sitelinks": 12,
+  "reason": "author",
+  "genres": [
+   "Q213051"
+  ]
+ },
+ {
+  "qid": "Q17056599",
+  "title_ru": null,
+  "title_orig": "The Narrow Road to the Deep North",
+  "author_qid": "Q1351191",
+  "author": "Ричард Флэнаган",
+  "year": 2014,
+  "sitelinks": 9,
+  "reason": "author",
+  "genres": [
+   "Q1196408"
+  ]
+ },
+ {
+  "qid": "Q1060522",
+  "title_ru": null,
+  "title_orig": "Oscar and Lucinda",
+  "author_qid": "Q313254",
+  "author": "Питер Кэри",
+  "year": 1988,
+  "sitelinks": 9,
+  "reason": "author",
+  "genres": [
+   "Q1196408"
+  ]
+ },
+ {
+  "qid": "Q3821351",
+  "title_ru": "Истинная история шайки Келли",
+  "title_orig": "True History of the Kelly Gang",
+  "author_qid": "Q313254",
+  "author": "Питер Кэри",
+  "year": 2000,
+  "sitelinks": 9,
+  "reason": "author",
+  "genres": [
+   "Q1196408",
+   "Q5937792"
+  ]
+ },
+ {
+  "qid": "Q2715462",
+  "title_ru": "И узре ослица Ангела Божия",
+  "title_orig": "And the Ass Saw the Angel",
+  "author_qid": "Q192668",
+  "author": "Ник Кейв",
+  "year": 1989,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": [
+   "Q20669641"
+  ]
+ },
+ {
+  "qid": "Q137536",
+  "title_ru": "Лестница Шильда",
+  "title_orig": "Schild's Ladder",
+  "author_qid": "Q316785",
+  "author": "Грег Иган",
+  "year": 2002,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q2364488",
+  "title_ru": "Город перестановок",
+  "title_orig": "Permutation City",
+  "author_qid": "Q316785",
+  "author": "Грег Иган",
+  "year": 1994,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": [
+   "Q1341831",
+   "Q20737414",
+   "Q24925",
+   "Q725757"
+  ]
+ },
+ {
+  "qid": "Q2392641",
+  "title_ru": "Карантин",
+  "title_orig": "Quarantine",
+  "author_qid": "Q316785",
+  "author": "Грег Иган",
+  "year": 1992,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": [
+   "Q24925",
+   "Q725757"
+  ]
+ },
+ {
+  "qid": "Q2439089",
+  "title_ru": null,
+  "title_orig": "Axiomatic",
+  "author_qid": "Q316785",
+  "author": "Грег Иган",
+  "year": 1995,
+  "sitelinks": 7,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q3205332",
+  "title_ru": "Отчаяние",
+  "title_orig": "Distress",
+  "author_qid": "Q316785",
+  "author": "Грег Иган",
+  "year": 1995,
+  "sitelinks": 7,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q7734156",
+  "title_ru": "Первый человек в Риме",
+  "title_orig": "The First Man in Rome",
+  "author_qid": "Q228801",
+  "author": "Колин Маккалоу",
+  "year": 1990,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": [
+   "Q1196408"
+  ]
+ },
+ {
+  "qid": "Q1757054",
+  "title_ru": null,
+  "title_orig": "Luminous",
+  "author_qid": "Q316785",
+  "author": "Грег Иган",
+  "year": 1998,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q3565822",
+  "title_ru": "Диаспора",
+  "title_orig": "Diaspora",
+  "author_qid": "Q316785",
+  "author": "Грег Иган",
+  "year": 1997,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q16386865",
+  "title_ru": "Парень со Снежной реки",
+  "title_orig": "The Man from Snowy River",
+  "author_qid": "Q436699",
+  "author": "Эндрю Бартон Патерсон",
+  "year": 1890,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q9632605",
+  "title_ru": null,
+  "title_orig": "The Shoes of the Fisherman",
+  "author_qid": "Q471021",
+  "author": "Моррис Уэст",
+  "year": 1963,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": [
+   "Q2254211"
+  ]
+ },
+ {
+  "qid": "Q19824791",
+  "title_ru": null,
+  "title_orig": "The Most Good You Can Do",
+  "author_qid": "Q211539",
+  "author": "Питер Сингер",
+  "year": 2015,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q16569753",
+  "title_ru": "Непристойная страсть",
+  "title_orig": "An Indecent Obsession",
+  "author_qid": "Q228801",
+  "author": "Колин Маккалоу",
+  "year": 1981,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q275134",
+  "title_ru": null,
+  "title_orig": "Parrot and Olivier in America",
+  "author_qid": "Q313254",
+  "author": "Питер Кэри",
+  "year": 2009,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": [
+   "Q1196408"
+  ]
+ },
+ {
+  "qid": "Q16240999",
+  "title_ru": "Глиняный мост",
+  "title_orig": "Bridge of Clay",
+  "author_qid": "Q61522",
+  "author": "Маркус Зузак",
+  "year": 2018,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q2874783",
+  "title_ru": null,
+  "title_orig": "Axiomatic",
+  "author_qid": "Q316785",
+  "author": "Грег Иган",
+  "year": 1990,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q631460",
+  "title_ru": null,
+  "title_orig": "Remembering Babylon",
+  "author_qid": "Q506430",
+  "author": "Дэвид Малуф",
+  "year": 1993,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q13395985",
+  "title_ru": null,
+  "title_orig": "The Arrival",
+  "author_qid": "Q588933",
+  "author": "Шон Тан",
+  "year": 2006,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q331228",
+  "title_ru": null,
+  "title_orig": "The Chant of Jimmie Blacksmith",
+  "author_qid": "Q298334",
+  "author": "Томас Кенилли",
+  "year": 1972,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q347325",
+  "title_ru": null,
+  "title_orig": "Confederates",
+  "author_qid": "Q298334",
+  "author": "Томас Кенилли",
+  "year": 1979,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4777264",
+  "title_ru": "Антоний и Клеопатра",
+  "title_orig": "Antony and Cleopatra",
+  "author_qid": "Q228801",
+  "author": "Колин Маккалоу",
+  "year": 2007,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7745100",
+  "title_ru": "Леди из «Миссолонги»",
+  "title_orig": "The Ladies of Missalonghi",
+  "author_qid": "Q228801",
+  "author": "Колин Маккалоу",
+  "year": 1987,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7803065",
+  "title_ru": "Тим",
+  "title_orig": "Tim",
+  "author_qid": "Q228801",
+  "author": "Колин Маккалоу",
+  "year": 1974,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7777751",
+  "title_ru": "Кража",
+  "title_orig": "Theft: A Love Story",
+  "author_qid": "Q313254",
+  "author": "Питер Кэри",
+  "year": 2006,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3059676",
+  "title_ru": null,
+  "title_orig": "Eugene",
+  "author_qid": "Q316785",
+  "author": "Грег Иган",
+  "year": 1990,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q3267352",
+  "title_ru": null,
+  "title_orig": "The Hundred Light-Year Diary",
+  "author_qid": "Q316785",
+  "author": "Грег Иган",
+  "year": 1992,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q15039620",
+  "title_ru": null,
+  "title_orig": "The Lost Thing",
+  "author_qid": "Q588933",
+  "author": "Шон Тан",
+  "year": 2000,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3824974",
+  "title_ru": null,
+  "title_orig": "The Lives of Animals",
+  "author_qid": "Q211539",
+  "author": "Питер Сингер",
+  "year": 1999,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": [
+   "Q8253"
+  ]
+ },
+ {
+  "qid": "Q1306623",
+  "title_ru": null,
+  "title_orig": "A River Town",
+  "author_qid": "Q298334",
+  "author": "Томас Кенилли",
+  "year": 1995,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": [
+   "Q1196408"
+  ]
+ },
+ {
+  "qid": "Q7767550",
+  "title_ru": null,
+  "title_orig": "The Survivor",
+  "author_qid": "Q298334",
+  "author": "Томас Кенилли",
+  "year": 1969,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q17033069",
+  "title_ru": null,
+  "title_orig": "Three Cheers for the Paraclete",
+  "author_qid": "Q298334",
+  "author": "Томас Кенилли",
+  "year": 1968,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3828682",
+  "title_ru": "Женщины Цезаря",
+  "title_orig": "Caesar's Women",
+  "author_qid": "Q228801",
+  "author": "Колин Маккалоу",
+  "year": 1996,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": [
+   "Q1196408"
+  ]
+ },
+ {
+  "qid": "Q16514148",
+  "title_ru": "Прикосновение",
+  "title_orig": "The Touch",
+  "author_qid": "Q228801",
+  "author": "Колин Маккалоу",
+  "year": 2003,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q16387200",
+  "title_ru": "Моя жизнь как фальшивка",
+  "title_orig": "My Life as a Fake",
+  "author_qid": "Q313254",
+  "author": "Питер Кэри",
+  "year": 2003,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q18796769",
+  "title_ru": null,
+  "title_orig": "His Illegal Self",
+  "author_qid": "Q313254",
+  "author": "Питер Кэри",
+  "year": 2008,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q20926287",
+  "title_ru": null,
+  "title_orig": "The Chemistry of Tears",
+  "author_qid": "Q313254",
+  "author": "Питер Кэри",
+  "year": 2012,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7771361",
+  "title_ru": "Подпёсок",
+  "title_orig": "The Underdog",
+  "author_qid": "Q61522",
+  "author": "Маркус Зузак",
+  "year": 1999,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7757918",
+  "title_ru": null,
+  "title_orig": "The Power",
+  "author_qid": "Q238378",
+  "author": "Ронда Берн",
+  "year": 2010,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": [
+   "Q3739522"
+  ]
+ },
+ {
+  "qid": "Q7738004",
+  "title_ru": null,
+  "title_orig": "The Great World",
+  "author_qid": "Q506430",
+  "author": "Дэвид Малуф",
+  "year": 1990,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7750034",
+  "title_ru": null,
+  "title_orig": "The Man from Ironbark",
+  "author_qid": "Q436699",
+  "author": "Эндрю Бартон Патерсон",
+  "year": 1892,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": [
+   "Q482"
+  ]
+ },
+ {
+  "qid": "Q19021641",
+  "title_ru": null,
+  "title_orig": "Saltbush Bill's Second Fight",
+  "author_qid": "Q436699",
+  "author": "Эндрю Бартон Патерсон",
+  "year": 1897,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q56490982",
+  "title_ru": null,
+  "title_orig": "The Salamander",
+  "author_qid": "Q471021",
+  "author": "Моррис Уэст",
+  "year": 1973,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q6967802",
+  "title_ru": null,
+  "title_orig": "How Are We to Live?",
+  "author_qid": "Q211539",
+  "author": "Питер Сингер",
+  "year": 1993,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q23305924",
+  "title_ru": null,
+  "title_orig": "One World: The Ethics of Globalisation",
+  "author_qid": "Q211539",
+  "author": "Питер Сингер",
+  "year": 2002,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7757464",
+  "title_ru": null,
+  "title_orig": "The Playmaker",
+  "author_qid": "Q298334",
+  "author": "Томас Кенилли",
+  "year": 1987,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7774774",
+  "title_ru": null,
+  "title_orig": "The Widow and Her Hero",
+  "author_qid": "Q298334",
+  "author": "Томас Кенилли",
+  "year": 2007,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q20926292",
+  "title_ru": "Дочери Марса",
+  "title_orig": "The Daughters of Mars",
+  "author_qid": "Q298334",
+  "author": "Томас Кенилли",
+  "year": 2012,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q21004511",
+  "title_ru": "Народный поезд",
+  "title_orig": "The People's Train",
+  "author_qid": "Q298334",
+  "author": "Томас Кенилли",
+  "year": 2009,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q16564870",
+  "title_ru": "Песнь о Трое",
+  "title_orig": "The Song of Troy",
+  "author_qid": "Q228801",
+  "author": "Колин Маккалоу",
+  "year": 1998,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q16570648",
+  "title_ru": "Символ веры третьего тысячелетия",
+  "title_orig": "A Creed for the Third Millennium",
+  "author_qid": "Q228801",
+  "author": "Колин Маккалоу",
+  "year": 1985,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5588260",
+  "title_ru": null,
+  "title_orig": "Gould's Book of Fish",
+  "author_qid": "Q1351191",
+  "author": "Ричард Флэнаган",
+  "year": 2001,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7771648",
+  "title_ru": null,
+  "title_orig": "The Unknown Terrorist",
+  "author_qid": "Q1351191",
+  "author": "Ричард Флэнаган",
+  "year": 2006,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7768165",
+  "title_ru": null,
+  "title_orig": "The Tax Inspector",
+  "author_qid": "Q313254",
+  "author": "Питер Кэри",
+  "year": 1991,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q16386250",
+  "title_ru": null,
+  "title_orig": "Illywhacker",
+  "author_qid": "Q313254",
+  "author": "Питер Кэри",
+  "year": 1985,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q17058475",
+  "title_ru": null,
+  "title_orig": "The Unusual Life of Tristan Smith",
+  "author_qid": "Q313254",
+  "author": "Питер Кэри",
+  "year": 1994,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q133208207",
+  "title_ru": null,
+  "title_orig": "Horse",
+  "author_qid": "Q260011",
+  "author": "Джеральдина Брукс",
+  "year": 2022,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q1196408"
+  ]
+ },
+ {
+  "qid": "Q3618204",
+  "title_ru": null,
+  "title_orig": "Year of Wonders",
+  "author_qid": "Q260011",
+  "author": "Джеральдина Брукс",
+  "year": 2001,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q6756693",
+  "title_ru": null,
+  "title_orig": "March",
+  "author_qid": "Q260011",
+  "author": "Джеральдина Брукс",
+  "year": 2005,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q1196408",
+   "Q6619804"
+  ]
+ },
+ {
+  "qid": "Q7165975",
+  "title_ru": null,
+  "title_orig": "People of the Book",
+  "author_qid": "Q260011",
+  "author": "Джеральдина Брукс",
+  "year": 2008,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q1196408",
+   "Q182015",
+   "Q6585139"
+  ]
+ },
+ {
+  "qid": "Q7727522",
+  "title_ru": null,
+  "title_orig": "The Conversations at Curlow Creek",
+  "author_qid": "Q506430",
+  "author": "Дэвид Малуф",
+  "year": 1996,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q1196408"
+  ]
+ },
+ {
+  "qid": "Q7759956",
+  "title_ru": null,
+  "title_orig": "The Red Tree",
+  "author_qid": "Q588933",
+  "author": "Шон Тан",
+  "year": 2001,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q137824491",
+  "title_ru": null,
+  "title_orig": "Black Swans",
+  "author_qid": "Q436699",
+  "author": "Эндрю Бартон Патерсон",
+  "year": 1893,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5685887",
+  "title_ru": null,
+  "title_orig": "Hay and Hell and Booligal",
+  "author_qid": "Q436699",
+  "author": "Эндрю Бартон Патерсон",
+  "year": 1896,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q19020287",
+  "title_ru": null,
+  "title_orig": "A Bush Christening",
+  "author_qid": "Q436699",
+  "author": "Эндрю Бартон Патерсон",
+  "year": 1893,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q19021625",
+  "title_ru": null,
+  "title_orig": "Saltbush Bill on the Patriarchs",
+  "author_qid": "Q436699",
+  "author": "Эндрю Бартон Патерсон",
+  "year": 1903,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q19021633",
+  "title_ru": null,
+  "title_orig": "Saltbush Bill's Gamecock",
+  "author_qid": "Q436699",
+  "author": "Эндрю Бартон Патерсон",
+  "year": 1898,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q19053032",
+  "title_ru": null,
+  "title_orig": "Conroy's Gap",
+  "author_qid": "Q436699",
+  "author": "Эндрю Бартон Патерсон",
+  "year": 1890,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q19067256",
+  "title_ru": null,
+  "title_orig": "In the Droving Days",
+  "author_qid": "Q436699",
+  "author": "Эндрю Бартон Патерсон",
+  "year": 1891,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7733527",
+  "title_ru": null,
+  "title_orig": "The Fatal Shore",
+  "author_qid": "Q1811222",
+  "author": "Роберт Хьюз",
+  "year": 1986,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q10916116"
+  ]
+ },
+ {
+  "qid": "Q28135852",
+  "title_ru": null,
+  "title_orig": "American Visions: The Epic History of Art in America",
+  "author_qid": "Q1811222",
+  "author": "Роберт Хьюз",
+  "year": 1997,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q27779830",
+  "title_ru": null,
+  "title_orig": "Daughter of Silence",
+  "author_qid": "Q471021",
+  "author": "Моррис Уэст",
+  "year": 1961,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q5937792"
+  ]
+ },
+ {
+  "qid": "Q27940687",
+  "title_ru": null,
+  "title_orig": "The Tower of Babel",
+  "author_qid": "Q471021",
+  "author": "Моррис Уэст",
+  "year": 1968,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q56827268",
+  "title_ru": null,
+  "title_orig": "Summer of the Red Wolf",
+  "author_qid": "Q471021",
+  "author": "Моррис Уэст",
+  "year": 1971,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q57205753",
+  "title_ru": null,
+  "title_orig": "Harlequin",
+  "author_qid": "Q471021",
+  "author": "Моррис Уэст",
+  "year": 1974,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q96374907",
+  "title_ru": null,
+  "title_orig": "Children of the Sun",
+  "author_qid": "Q471021",
+  "author": "Моррис Уэст",
+  "year": 1957,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q96392392",
+  "title_ru": null,
+  "title_orig": "McCreary Moves In",
+  "author_qid": "Q471021",
+  "author": "Моррис Уэст",
+  "year": 1958,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q96409595",
+  "title_ru": null,
+  "title_orig": "The Second Victory",
+  "author_qid": "Q471021",
+  "author": "Моррис Уэст",
+  "year": 1958,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q122235033",
+  "title_ru": null,
+  "title_orig": "The Clowns of God",
+  "author_qid": "Q471021",
+  "author": "Моррис Уэст",
+  "year": 1981,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q19706838",
+  "title_ru": null,
+  "title_orig": "Marx: A Very Short Introduction",
+  "author_qid": "Q211539",
+  "author": "Питер Сингер",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q19655986",
+  "title_ru": null,
+  "title_orig": "The Ethics of What We Eat: Why Our Food Choices Matter",
+  "author_qid": "Q211539",
+  "author": "Питер Сингер",
+  "year": 2006,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q111938916",
+  "title_ru": null,
+  "title_orig": "Daddy, We Hardly Knew You",
+  "author_qid": "Q103591",
+  "author": "Жермен Грир",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q24807247",
+  "title_ru": null,
+  "title_orig": "White Beech: The Rainforest Years",
+  "author_qid": "Q103591",
+  "author": "Жермен Грир",
+  "year": 2013,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q6411731",
+  "title_ru": null,
+  "title_orig": "King Ink II",
+  "author_qid": "Q192668",
+  "author": "Ник Кейв",
+  "year": 1997,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q85808451",
+  "title_ru": null,
+  "title_orig": "The Sick Bag Song",
+  "author_qid": "Q192668",
+  "author": "Ник Кейв",
+  "year": 2015,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5247583",
+  "title_ru": null,
+  "title_orig": "Death of a River Guide",
+  "author_qid": "Q1351191",
+  "author": "Ричард Флэнаган",
+  "year": 1994,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7765440",
+  "title_ru": null,
+  "title_orig": "The Sound of One Hand Clapping",
+  "author_qid": "Q1351191",
+  "author": "Ричард Флэнаган",
+  "year": 1997,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7968176",
+  "title_ru": null,
+  "title_orig": "Wanting",
+  "author_qid": "Q1351191",
+  "author": "Ричард Флэнаган",
+  "year": 2008,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5447922",
+  "title_ru": "Против Рубена Волфа",
+  "title_orig": "Fighting Ruben Wolfe",
+  "author_qid": "Q61522",
+  "author": "Маркус Зузак",
+  "year": 2000,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7883573",
+  "title_ru": null,
+  "title_orig": "Underdogs",
+  "author_qid": "Q61522",
+  "author": "Маркус Зузак",
+  "year": 2011,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q1233720"
+  ]
+ },
+ {
+  "qid": "Q16967311",
+  "title_ru": "Когда псы плачут",
+  "title_orig": "When Dogs Cry",
+  "author_qid": "Q61522",
+  "author": "Маркус Зузак",
+  "year": 2001,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7749387",
+  "title_ru": null,
+  "title_orig": "The Magic",
+  "author_qid": "Q238378",
+  "author": "Ронда Берн",
+  "year": 2012,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7753732",
+  "title_ru": null,
+  "title_orig": "The New Rulers of the World",
+  "author_qid": "Q471546",
+  "author": "Джон Пилджер",
+  "year": 2002,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q2142888"
+  ]
+ },
+ {
+  "qid": "Q23541370",
+  "title_ru": null,
+  "title_orig": "My Career Goes Bung",
+  "author_qid": "Q984",
+  "author": "Майлз Франклин",
+  "year": 1946,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q8253"
+  ]
+ },
+ {
+  "qid": "Q24886797",
+  "title_ru": null,
+  "title_orig": "Prelude to Waking",
+  "author_qid": "Q984",
+  "author": "Майлз Франклин",
+  "year": 1950,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q8253"
+  ]
+ },
+ {
+  "qid": "Q24886858",
+  "title_ru": null,
+  "title_orig": "Some Everyday Folk and Dawn",
+  "author_qid": "Q984",
+  "author": "Майлз Франклин",
+  "year": 1909,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q8253"
+  ]
+ },
+ {
+  "qid": "Q24887611",
+  "title_ru": null,
+  "title_orig": "Ten Creeks Run",
+  "author_qid": "Q984",
+  "author": "Майлз Франклин",
+  "year": 1930,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q8253"
+  ]
+ },
+ {
+  "qid": "Q24891098",
+  "title_ru": null,
+  "title_orig": "Back to Bool Bool",
+  "author_qid": "Q984",
+  "author": "Майлз Франклин",
+  "year": 1931,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q24892909",
+  "title_ru": null,
+  "title_orig": "Old Blastus of Bandicoot",
+  "author_qid": "Q984",
+  "author": "Майлз Франклин",
+  "year": 1931,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q8253"
+  ]
+ },
+ {
+  "qid": "Q24896117",
+  "title_ru": null,
+  "title_orig": "All That Swagger",
+  "author_qid": "Q984",
+  "author": "Майлз Франклин",
+  "year": 1936,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q8253"
+  ]
+ },
+ {
+  "qid": "Q24896320",
+  "title_ru": null,
+  "title_orig": "Bring the Monkey",
+  "author_qid": "Q984",
+  "author": "Майлз Франклин",
+  "year": 1933,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q8253"
+  ]
+ },
+ {
+  "qid": "Q24902263",
+  "title_ru": null,
+  "title_orig": "Pioneers on Parade",
+  "author_qid": "Q984",
+  "author": "Майлз Франклин",
+  "year": 1939,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q8253"
+  ]
+ },
+ {
+  "qid": "Q25218939",
+  "title_ru": null,
+  "title_orig": "Up the Country",
+  "author_qid": "Q984",
+  "author": "Майлз Франклин",
+  "year": 1928,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q8253"
+  ]
+ },
+ {
+  "qid": "Q7038424",
+  "title_ru": null,
+  "title_orig": "Nine Parts of Desire",
+  "author_qid": "Q260011",
+  "author": "Джеральдина Брукс",
+  "year": 1994,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q21203416",
+  "title_ru": null,
+  "title_orig": "The Secret Chord",
+  "author_qid": "Q260011",
+  "author": "Джеральдина Брукс",
+  "year": 2015,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q134609806",
+  "title_ru": null,
+  "title_orig": "Every Move You Make",
+  "author_qid": "Q506430",
+  "author": "Дэвид Малуф",
+  "year": 2006,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q140325408",
+  "title_ru": null,
+  "title_orig": "Child's Play",
+  "author_qid": "Q506430",
+  "author": "Дэвид Малуф",
+  "year": 1981,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q6647667"
+  ]
+ },
+ {
+  "qid": "Q140325419",
+  "title_ru": null,
+  "title_orig": "Typewriter Music",
+  "author_qid": "Q506430",
+  "author": "Дэвид Малуф",
+  "year": 2007,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q140325429",
+  "title_ru": null,
+  "title_orig": "The Year of the Foxes",
+  "author_qid": "Q506430",
+  "author": "Дэвид Малуф",
+  "year": 1969,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q140346534",
+  "title_ru": null,
+  "title_orig": "Harland's Half Acre",
+  "author_qid": "Q506430",
+  "author": "Дэвид Малуф",
+  "year": 1984,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q140352799",
+  "title_ru": null,
+  "title_orig": "Earth Hour",
+  "author_qid": "Q506430",
+  "author": "Дэвид Малуф",
+  "year": 2014,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5463135",
+  "title_ru": null,
+  "title_orig": "Fly Away Peter",
+  "author_qid": "Q506430",
+  "author": "Дэвид Малуф",
+  "year": 1982,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q21803247"
+  ]
+ },
+ {
+  "qid": "Q6698887",
+  "title_ru": "Люськин ломаный английский",
+  "title_orig": "Ludmila's Broken English",
+  "author_qid": "Q336565",
+  "author": "Ди Би Си Пьер",
+  "year": 2006,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q40831",
+   "Q53094"
+  ]
+ },
+ {
+  "qid": "Q131727494",
+  "title_ru": null,
+  "title_orig": "Question 7",
+  "author_qid": "Q1351191",
+  "author": "Ричард Флэнаган",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q133527735",
+  "title_ru": null,
+  "title_orig": "The Living Sea of Waking Dreams",
+  "author_qid": "Q1351191",
+  "author": "Ричард Флэнаган",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q138565088",
+  "title_ru": null,
+  "title_orig": "I Am the Messenger",
+  "author_qid": "Q61522",
+  "author": "Маркус Зузак",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q105429263",
+  "title_ru": null,
+  "title_orig": "Foreign Correspondence: A Pen Pal's Journey from Down Under to All Over",
+  "author_qid": "Q260011",
+  "author": "Джеральдина Брукс",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q129357756",
+  "title_ru": null,
+  "title_orig": "Horse",
+  "author_qid": "Q260011",
+  "author": "Джеральдина Брукс",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q133554683",
+  "title_ru": null,
+  "title_orig": "Caleb's Crossing",
+  "author_qid": "Q260011",
+  "author": "Джеральдина Брукс",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q134989635",
+  "title_ru": null,
+  "title_orig": "Tales from Outer Suburbia",
+  "author_qid": "Q588933",
+  "author": "Шон Тан",
+  "year": 2008,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q135094539",
+  "title_ru": null,
+  "title_orig": "Tales from the Inner City",
+  "author_qid": "Q588933",
+  "author": "Шон Тан",
+  "year": 2018,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q133571379",
+  "title_ru": null,
+  "title_orig": "Breakfast with the Borgias",
+  "author_qid": "Q336565",
+  "author": "Ди Би Си Пьер",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ }
+]

@@ -1,0 +1,244 @@
+[
+ {
+  "qid": "Q6549024",
+  "title_ru": null,
+  "title_orig": "Limbo",
+  "author_qid": "Q1722859",
+  "author": "Камау Брейтуэйт",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7734907",
+  "title_ru": null,
+  "title_orig": "The Forty Thieves",
+  "author_qid": "Q7349200",
+  "author": "Роберт Рис",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q217117",
+   "Q39818"
+  ]
+ },
+ {
+  "qid": "Q111937828",
+  "title_ru": null,
+  "title_orig": "The Emigrants",
+  "author_qid": "Q1340511",
+  "author": "Джордж Лемминг",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q23307454",
+  "title_ru": null,
+  "title_orig": "In the Castle of My Skin",
+  "author_qid": "Q1340511",
+  "author": "Джордж Лемминг",
+  "year": 1953,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q223945"
+  ]
+ },
+ {
+  "qid": "Q125817770",
+  "title_ru": null,
+  "title_orig": "Redemption in Indigo",
+  "author_qid": "Q14949582",
+  "author": "Karen Lord",
+  "year": 2010,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q73809704",
+  "title_ru": null,
+  "title_orig": "My Grandfather's Narrow Escape",
+  "author_qid": "Q7349200",
+  "author": "Роберт Рис",
+  "year": 1864,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q18394158",
+  "title_ru": null,
+  "title_orig": "Thinking and Destiny",
+  "author_qid": "Q15485375",
+  "author": "Harold W. Percival",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q42186048",
+  "title_ru": null,
+  "title_orig": "Natives of My Person",
+  "author_qid": "Q1340511",
+  "author": "Джордж Лемминг",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q42186103",
+  "title_ru": null,
+  "title_orig": "Of Age and Innocence",
+  "author_qid": "Q1340511",
+  "author": "Джордж Лемминг",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q42186359",
+  "title_ru": null,
+  "title_orig": "Season of Adventure",
+  "author_qid": "Q1340511",
+  "author": "Джордж Лемминг",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q42186816",
+  "title_ru": null,
+  "title_orig": "Water with Berries",
+  "author_qid": "Q1340511",
+  "author": "Джордж Лемминг",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q125817772",
+  "title_ru": null,
+  "title_orig": "The Galaxy Game",
+  "author_qid": "Q14949582",
+  "author": "Karen Lord",
+  "year": 2015,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q131382237",
+  "title_ru": null,
+  "title_orig": "The Best of All Possible Worlds",
+  "author_qid": "Q14949582",
+  "author": "Karen Lord",
+  "year": 2013,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q131382921",
+  "title_ru": null,
+  "title_orig": "The Blue, Beautiful World",
+  "author_qid": "Q14949582",
+  "author": "Karen Lord",
+  "year": 2023,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q131415664",
+  "title_ru": null,
+  "title_orig": "Unraveling",
+  "author_qid": "Q14949582",
+  "author": "Karen Lord",
+  "year": 2019,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": [
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q135093039",
+  "title_ru": null,
+  "title_orig": "The Best American Science Fiction and Fantasy 2021",
+  "author_qid": "Q14949582",
+  "author": "Karen Lord",
+  "year": 2021,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q140195183",
+  "title_ru": null,
+  "title_orig": "The Plague Doctors",
+  "author_qid": "Q14949582",
+  "author": "Karen Lord",
+  "year": 2020,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q142142584",
+  "title_ru": null,
+  "title_orig": "Still Worth It",
+  "author_qid": "Q142142564",
+  "author": "Xavier Marcus",
+  "year": 2026,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q142142585",
+  "title_ru": null,
+  "title_orig": "My First Goal",
+  "author_qid": "Q142142564",
+  "author": "Xavier Marcus",
+  "year": 2026,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q142142586",
+  "title_ru": null,
+  "title_orig": "Sword and Armor",
+  "author_qid": "Q142142564",
+  "author": "Xavier Marcus",
+  "year": 2026,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q142142587",
+  "title_ru": null,
+  "title_orig": "My Dog Can Fly?",
+  "author_qid": "Q142142564",
+  "author": "Xavier Marcus",
+  "year": 2026,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ }
+]

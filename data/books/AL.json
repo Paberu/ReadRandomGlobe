@@ -1,0 +1,59 @@
+[
+ {
+  "qid": "Q13039831",
+  "title_ru": null,
+  "title_orig": "Hasta La Vista",
+  "author_qid": "Q3301264",
+  "author": "Petro Marko",
+  "year": null,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7760864",
+  "title_ru": null,
+  "title_orig": "The Rise and Fall of Comrade Zylo",
+  "author_qid": "Q382104",
+  "author": "Дритеро Аголы",
+  "year": 1972,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q128758"
+  ]
+ },
+ {
+  "qid": "Q13040078",
+  "title_ru": null,
+  "title_orig": "I humburi",
+  "author_qid": "Q982745",
+  "author": "Фатос Конголи",
+  "year": null,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q13039990",
+  "title_ru": null,
+  "title_orig": "Horizont",
+  "author_qid": "Q3301264",
+  "author": "Petro Marko",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q16357263",
+  "title_ru": null,
+  "title_orig": "petro marko  shpella e piratve",
+  "author_qid": "Q3301264",
+  "author": "Petro Marko",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ }
+]

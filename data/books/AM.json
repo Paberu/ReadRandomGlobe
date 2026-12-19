@@ -1,0 +1,26 @@
+[
+ {
+  "qid": "Q34570401",
+  "title_ru": "Сос и Вардитер",
+  "title_orig": "Сос и Вардитер",
+  "author_qid": "Q3653194",
+  "author": "Перч Прошьян",
+  "year": 1860,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q12799318"
+  ]
+ },
+ {
+  "qid": "Q54806800",
+  "title_ru": "Обратная сторона Земли",
+  "title_orig": "The Other Side of the Earth",
+  "author_qid": "Q7035479",
+  "author": "Никол Пашинян",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ }
+]

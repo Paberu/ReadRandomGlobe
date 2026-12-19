@@ -1,0 +1,167 @@
+[
+ {
+  "qid": "Q673156",
+  "title_ru": "Лейли и Маджнун",
+  "title_orig": "Layla and Majnun",
+  "author_qid": "Q234908",
+  "author": "Низами Гянджеви",
+  "year": null,
+  "sitelinks": 49,
+  "reason": "author",
+  "genres": [
+   "Q2735649"
+  ]
+ },
+ {
+  "qid": "Q61076",
+  "title_ru": "Хосров и Ширин",
+  "title_orig": "Khosrow and Shirin",
+  "author_qid": "Q234908",
+  "author": "Низами Гянджеви",
+  "year": null,
+  "sitelinks": 30,
+  "reason": "author",
+  "genres": [
+   "Q1505583",
+   "Q482"
+  ]
+ },
+ {
+  "qid": "Q4679100",
+  "title_ru": "Семь красавиц",
+  "title_orig": "The Seven Beauties",
+  "author_qid": "Q234908",
+  "author": "Низами Гянджеви",
+  "year": 1197,
+  "sitelinks": 18,
+  "reason": "author",
+  "genres": [
+   "Q1505583",
+   "Q482"
+  ]
+ },
+ {
+  "qid": "Q4679088",
+  "title_ru": "Искандер-наме",
+  "title_orig": "Iskandarnama",
+  "author_qid": "Q234908",
+  "author": "Низами Гянджеви",
+  "year": null,
+  "sitelinks": 15,
+  "reason": "author",
+  "genres": [
+   "Q1505583"
+  ]
+ },
+ {
+  "qid": "Q15555061",
+  "title_ru": "Лейли и Меджнун (Низами Гянджеви)",
+  "title_orig": "Layla and Majnun",
+  "author_qid": "Q234908",
+  "author": "Низами Гянджеви",
+  "year": null,
+  "sitelinks": 14,
+  "reason": "author",
+  "genres": [
+   "Q1505583"
+  ]
+ },
+ {
+  "qid": "Q4679080",
+  "title_ru": "cекреты сокровиша",
+  "title_orig": "The Storehouse of Mysteries",
+  "author_qid": "Q234908",
+  "author": "Низами Гянджеви",
+  "year": null,
+  "sitelinks": 13,
+  "reason": "author",
+  "genres": [
+   "Q1505583",
+   "Q482"
+  ]
+ },
+ {
+  "qid": "Q3196058",
+  "title_ru": "Хамсе",
+  "title_orig": "Khamsa",
+  "author_qid": "Q234908",
+  "author": "Низами Гянджеви",
+  "year": null,
+  "sitelinks": 12,
+  "reason": "author",
+  "genres": [
+   "Q482",
+   "Q6025203"
+  ]
+ },
+ {
+  "qid": "Q1968443",
+  "title_ru": "Судебник Мхитара Гоша",
+  "title_orig": "Datastanagirk",
+  "author_qid": "Q2622569",
+  "author": "Мхитар Гош",
+  "year": null,
+  "sitelinks": 10,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4801829",
+  "title_ru": null,
+  "title_orig": "Artush and Zaur",
+  "author_qid": "Q4724595",
+  "author": "Ali Akbar",
+  "year": 2009,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": [
+   "Q3139891"
+  ]
+ },
+ {
+  "qid": "Q21034830",
+  "title_ru": "Книга Бакыргана",
+  "title_orig": "Baqirghan Kitabi",
+  "author_qid": "Q982506",
+  "author": "Насими",
+  "year": null,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q120736317",
+  "title_ru": null,
+  "title_orig": "Sığmazam",
+  "author_qid": "Q982506",
+  "author": "Насими",
+  "year": null,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q97035888",
+  "title_ru": null,
+  "title_orig": "Sultan Sanjar and the Old Woman",
+  "author_qid": "Q234908",
+  "author": "Низами Гянджеви",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q70427756",
+  "title_ru": null,
+  "title_orig": "Makhzan al-Asrar",
+  "author_qid": "Q234908",
+  "author": "Низами Гянджеви",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": [
+   "Q546729"
+  ]
+ }
+]

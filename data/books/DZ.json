@@ -1,0 +1,191 @@
+[
+ {
+  "qid": "Q2943602",
+  "title_ru": null,
+  "title_orig": "What the Day Owes the Night",
+  "author_qid": "Q313182",
+  "author": "Ясмина Хадра",
+  "year": 2010,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3202540",
+  "title_ru": null,
+  "title_orig": "Yasmina Khadra",
+  "author_qid": "Q313182",
+  "author": "Ясмина Хадра",
+  "year": 2005,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4659048",
+  "title_ru": null,
+  "title_orig": "A Promenade of the Hearts",
+  "author_qid": "Q2827458",
+  "author": "Ahmad al-Tifashi",
+  "year": null,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": [
+   "Q3139891"
+  ]
+ },
+ {
+  "qid": "Q104972560",
+  "title_ru": "аль-Касыда аль-Хамзийя",
+  "title_orig": "al-Qasida al-Hamziyya",
+  "author_qid": "Q2922506",
+  "author": "Мухаммад аль-Бусири",
+  "year": null,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q21872883",
+  "title_ru": null,
+  "title_orig": "The Swallows of Kabul",
+  "author_qid": "Q313182",
+  "author": "Ясмина Хадра",
+  "year": 2002,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3209520",
+  "title_ru": null,
+  "title_orig": "La_Grande_Maison",
+  "author_qid": "Q462649",
+  "author": "Мухаммед Диб",
+  "year": 1952,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3205418",
+  "title_ru": null,
+  "title_orig": "The African Equation",
+  "author_qid": "Q313182",
+  "author": "Ясмина Хадра",
+  "year": 2011,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q22248325",
+  "title_ru": null,
+  "title_orig": "The dictator's last night",
+  "author_qid": "Q313182",
+  "author": "Ясмина Хадра",
+  "year": 2015,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3204086",
+  "title_ru": null,
+  "title_orig": "The Fire (Dib novel)",
+  "author_qid": "Q462649",
+  "author": "Мухаммед Диб",
+  "year": 1954,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3224954",
+  "title_ru": null,
+  "title_orig": "Le Métier à tisser",
+  "author_qid": "Q462649",
+  "author": "Мухаммед Диб",
+  "year": 1957,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q112575334",
+  "title_ru": null,
+  "title_orig": "lūnǧẗ wālġūl",
+  "author_qid": "Q12214716",
+  "author": "Zuhur Wanasi",
+  "year": null,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q48749983",
+  "title_ru": null,
+  "title_orig": "Our Wealth",
+  "author_qid": "Q3192835",
+  "author": "Kaouther Adimi",
+  "year": 2018,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q60849259",
+  "title_ru": null,
+  "title_orig": "La Répudiation",
+  "author_qid": "Q965861",
+  "author": "Рашид Буджедра",
+  "year": 1969,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q115627928",
+  "title_ru": null,
+  "title_orig": "aẖbār mlūk bnī ʿbīd ūsīrthm",
+  "author_qid": "Q2922506",
+  "author": "Мухаммад аль-Бусири",
+  "year": 1927,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q137803828",
+  "title_ru": null,
+  "title_orig": "The Sirens of Baghdad",
+  "author_qid": "Q313182",
+  "author": "Ясмина Хадра",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q84146341",
+  "title_ru": null,
+  "title_orig": "The Attack",
+  "author_qid": "Q313182",
+  "author": "Ясмина Хадра",
+  "year": 2005,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q42184620",
+  "title_ru": null,
+  "title_orig": "The Obstinate Snail",
+  "author_qid": "Q965861",
+  "author": "Рашид Буджедра",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ }
+]

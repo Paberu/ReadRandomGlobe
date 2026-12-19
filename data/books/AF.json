@@ -1,0 +1,48 @@
+[
+ {
+  "qid": "Q7529920",
+  "title_ru": null,
+  "title_orig": "Siraj al-Tawarikh",
+  "author_qid": "Q3064681",
+  "author": "Faiz Muhammad Kateb",
+  "year": 1912,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7098342",
+  "title_ru": null,
+  "title_orig": "Opium Nation",
+  "author_qid": "Q5435218",
+  "author": "Fariba Nawa",
+  "year": 2011,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7285155",
+  "title_ru": null,
+  "title_orig": "Raising My Voice",
+  "author_qid": "Q253378",
+  "author": "Малалай Джойя",
+  "year": 2009,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q36279"
+  ]
+ },
+ {
+  "qid": "Q131369244",
+  "title_ru": null,
+  "title_orig": "Kitāb Tatimmat Al-Bayān Fī Tārīkh Al-Afghān",
+  "author_qid": "Q298434",
+  "author": "Джамал-ад-дин Афгани",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ }
+]

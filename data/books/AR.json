@@ -1,0 +1,1144 @@
+[
+ {
+  "qid": "Q20064904",
+  "title_ru": "Laudato si’",
+  "title_orig": "Laudato si'",
+  "author_qid": "Q450675",
+  "author": "Франциск",
+  "year": 2015,
+  "sitelinks": 34,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q2483432",
+  "title_ru": "Вымышленные истории",
+  "title_orig": "Ficciones",
+  "author_qid": "Q909",
+  "author": "Хорхе Луис Борхес",
+  "year": 1944,
+  "sitelinks": 28,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q832330",
+  "title_ru": null,
+  "title_orig": "Martín Fierro",
+  "author_qid": "Q377623",
+  "author": "Хосе Эрнандес",
+  "year": 1872,
+  "sitelinks": 27,
+  "reason": "author",
+  "genres": [
+   "Q37484",
+   "Q474090",
+   "Q832383"
+  ]
+ },
+ {
+  "qid": "Q473",
+  "title_ru": "Вавилонская библиотека",
+  "title_orig": "The Library of Babel",
+  "author_qid": "Q909",
+  "author": "Хорхе Луис Борхес",
+  "year": 1944,
+  "sitelinks": 25,
+  "reason": "author",
+  "genres": [
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q743304",
+  "title_ru": null,
+  "title_orig": "The Aleph",
+  "author_qid": "Q909",
+  "author": "Хорхе Луис Борхес",
+  "year": 1949,
+  "sitelinks": 23,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q2833629",
+  "title_ru": null,
+  "title_orig": "El Túnel",
+  "author_qid": "Q186630",
+  "author": "Эрнесто Сабато",
+  "year": 1948,
+  "sitelinks": 18,
+  "reason": "author",
+  "genres": [
+   "Q101240581",
+   "Q67200374"
+  ]
+ },
+ {
+  "qid": "Q1673835",
+  "title_ru": "Тлён, Укбар, Орбис Терциус",
+  "title_orig": "Tlön, Uqbar, Orbis Tertius",
+  "author_qid": "Q909",
+  "author": "Хорхе Луис Борхес",
+  "year": 1940,
+  "sitelinks": 17,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q9326077"
+  ]
+ },
+ {
+  "qid": "Q1097462",
+  "title_ru": "Сад расходящихся тропок",
+  "title_orig": "The Garden of Forking Paths",
+  "author_qid": "Q909",
+  "author": "Хорхе Луис Борхес",
+  "year": 1941,
+  "sitelinks": 15,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q5937792"
+  ]
+ },
+ {
+  "qid": "Q646668",
+  "title_ru": "Поцелуй женщины-паука",
+  "title_orig": "Kiss of the Spider Woman",
+  "author_qid": "Q284560",
+  "author": "Мануэль Пуиг",
+  "year": 1976,
+  "sitelinks": 15,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q2489763",
+  "title_ru": "Фунес памятливый",
+  "title_orig": "Funes the Memorious",
+  "author_qid": "Q909",
+  "author": "Хорхе Луис Борхес",
+  "year": 1942,
+  "sitelinks": 14,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q1196790",
+  "title_ru": "Всеобщая история бесчестья",
+  "title_orig": "A Universal History of Infamy",
+  "author_qid": "Q909",
+  "author": "Хорхе Луис Борхес",
+  "year": 1935,
+  "sitelinks": 13,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q2470062",
+  "title_ru": "Пьер Менар, автор «Дон Кихота»",
+  "title_orig": "Pierre Menard, Author of the Quixote",
+  "author_qid": "Q909",
+  "author": "Хорхе Луис Борхес",
+  "year": 1939,
+  "sitelinks": 13,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q2563052",
+  "title_ru": "Изобретение Мореля",
+  "title_orig": "The Invention of Morel",
+  "author_qid": "Q298035",
+  "author": "Адольфо Биой Касарес",
+  "year": 1940,
+  "sitelinks": 12,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q807736",
+  "title_ru": "Факундо (книга)",
+  "title_orig": "Facundo",
+  "author_qid": "Q254041",
+  "author": "Доминго Фаустино Сармьенто",
+  "year": 1845,
+  "sitelinks": 12,
+  "reason": "author",
+  "genres": [
+   "Q35760",
+   "Q36279"
+  ]
+ },
+ {
+  "qid": "Q3436977",
+  "title_ru": null,
+  "title_orig": "On Heroes and Tombs",
+  "author_qid": "Q186630",
+  "author": "Эрнесто Сабато",
+  "year": 1961,
+  "sitelinks": 12,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q2135787",
+  "title_ru": null,
+  "title_orig": "The Circular Ruins",
+  "author_qid": "Q909",
+  "author": "Хорхе Луис Борхес",
+  "year": null,
+  "sitelinks": 11,
+  "reason": "author",
+  "genres": [
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q1420059",
+  "title_ru": null,
+  "title_orig": "The Zahir",
+  "author_qid": "Q909",
+  "author": "Хорхе Луис Борхес",
+  "year": 1947,
+  "sitelinks": 11,
+  "reason": "author",
+  "genres": [
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q3035906",
+  "title_ru": null,
+  "title_orig": "Don Segundo Sombra",
+  "author_qid": "Q629931",
+  "author": "Рикардо Гуиральдес",
+  "year": 1926,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": [
+   "Q3445758",
+   "Q832383"
+  ]
+ },
+ {
+  "qid": "Q8698953",
+  "title_ru": null,
+  "title_orig": "Sobre el cielo y la tierra",
+  "author_qid": "Q450675",
+  "author": "Франциск",
+  "year": 2010,
+  "sitelinks": 7,
+  "reason": "author",
+  "genres": [
+   "Q34178",
+   "Q5135744"
+  ]
+ },
+ {
+  "qid": "Q3794163",
+  "title_ru": null,
+  "title_orig": "Mad Toy",
+  "author_qid": "Q188838",
+  "author": "Роберто Арльт",
+  "year": 1926,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": [
+   "Q223945",
+   "Q837024"
+  ]
+ },
+ {
+  "qid": "Q5968530",
+  "title_ru": null,
+  "title_orig": "La vuelta de Martín Fierro",
+  "author_qid": "Q377623",
+  "author": "Хосе Эрнандес",
+  "year": 1879,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": [
+   "Q474090",
+   "Q832383"
+  ]
+ },
+ {
+  "qid": "Q5813573",
+  "title_ru": "Сон на солнце",
+  "title_orig": "Asleep in the Sun",
+  "author_qid": "Q298035",
+  "author": "Адольфо Биой Касарес",
+  "year": 1973,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q5703742",
+  "title_ru": null,
+  "title_orig": "Argirópolis",
+  "author_qid": "Q254041",
+  "author": "Доминго Фаустино Сармьенто",
+  "year": 1850,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3076257",
+  "title_ru": null,
+  "title_orig": "Abaddón el exterminador",
+  "author_qid": "Q186630",
+  "author": "Эрнесто Сабато",
+  "year": 1974,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7257275",
+  "title_ru": null,
+  "title_orig": "Pubis Angelical",
+  "author_qid": "Q284560",
+  "author": "Мануэль Пуиг",
+  "year": 1979,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q580827",
+  "title_ru": null,
+  "title_orig": "Heartbreak Tango",
+  "author_qid": "Q284560",
+  "author": "Мануэль Пуиг",
+  "year": null,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": [
+   "Q193195"
+  ]
+ },
+ {
+  "qid": "Q6462995",
+  "title_ru": null,
+  "title_orig": "La Guerra Gaucha",
+  "author_qid": "Q188875",
+  "author": "Леопольдо Лугонес",
+  "year": null,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q56122354",
+  "title_ru": null,
+  "title_orig": "Fever Dream",
+  "author_qid": "Q7408607",
+  "author": "Саманта Швеблин",
+  "year": 2014,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": [
+   "Q16575965"
+  ]
+ },
+ {
+  "qid": "Q7303244",
+  "title_ru": null,
+  "title_orig": "Recuerdos de Provincia",
+  "author_qid": "Q254041",
+  "author": "Доминго Фаустино Сармьенто",
+  "year": null,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": [
+   "Q4184"
+  ]
+ },
+ {
+  "qid": "Q20995248",
+  "title_ru": null,
+  "title_orig": "Men and Gears",
+  "author_qid": "Q186630",
+  "author": "Эрнесто Сабато",
+  "year": 1951,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5402620",
+  "title_ru": null,
+  "title_orig": "Eternal Curse on the Reader of These Pages",
+  "author_qid": "Q284560",
+  "author": "Мануэль Пуиг",
+  "year": 1980,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q6417116",
+  "title_ru": null,
+  "title_orig": "Kiss of the Spider Woman",
+  "author_qid": "Q284560",
+  "author": "Мануэль Пуиг",
+  "year": null,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q2478271",
+  "title_ru": null,
+  "title_orig": "La cautiva",
+  "author_qid": "Q188859",
+  "author": "Эстебан Хосе Эчеверриа",
+  "year": 1837,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q22909366",
+  "title_ru": null,
+  "title_orig": "The Slaughter Yard",
+  "author_qid": "Q188859",
+  "author": "Эстебан Хосе Эчеверриа",
+  "year": 1872,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5352372",
+  "title_ru": null,
+  "title_orig": "El amor brujo",
+  "author_qid": "Q188838",
+  "author": "Роберто Арльт",
+  "year": 1932,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5681593",
+  "title_ru": null,
+  "title_orig": "Respiración artificial",
+  "author_qid": "Q583814",
+  "author": "Рикардо Пилья",
+  "year": 1980,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q66486262",
+  "title_ru": null,
+  "title_orig": "Mouthful of Birds",
+  "author_qid": "Q7408607",
+  "author": "Саманта Швеблин",
+  "year": 2009,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3698458",
+  "title_ru": null,
+  "title_orig": "Chronicles of Bustos Domecq",
+  "author_qid": "Q298035",
+  "author": "Адольфо Биой Касарес",
+  "year": 1967,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3954621",
+  "title_ru": null,
+  "title_orig": "Six Problems for Don Isidro Parodi",
+  "author_qid": "Q298035",
+  "author": "Адольфо Биой Касарес",
+  "year": 1942,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q5937792"
+  ]
+ },
+ {
+  "qid": "Q5642085",
+  "title_ru": null,
+  "title_orig": "The adventure of a photographer in La Plata",
+  "author_qid": "Q298035",
+  "author": "Адольфо Биой Касарес",
+  "year": 1985,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q6077510",
+  "title_ru": "План Побега",
+  "title_orig": "A Plan for Escape",
+  "author_qid": "Q298035",
+  "author": "Адольфо Биой Касарес",
+  "year": 1945,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q20828379",
+  "title_ru": null,
+  "title_orig": "Heterodoxy",
+  "author_qid": "Q186630",
+  "author": "Эрнесто Сабато",
+  "year": 1953,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4898214",
+  "title_ru": null,
+  "title_orig": "Betrayed by Rita Hayworth",
+  "author_qid": "Q284560",
+  "author": "Мануэль Пуиг",
+  "year": 1968,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q223945"
+  ]
+ },
+ {
+  "qid": "Q5694002",
+  "title_ru": null,
+  "title_orig": "Strange Forces",
+  "author_qid": "Q188875",
+  "author": "Леопольдо Лугонес",
+  "year": 1906,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q16575965"
+  ]
+ },
+ {
+  "qid": "Q5660282",
+  "title_ru": null,
+  "title_orig": "Aguafuertes porteñas",
+  "author_qid": "Q188838",
+  "author": "Роберто Арльт",
+  "year": 1928,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": [
+   "Q35760",
+   "Q6923478"
+  ]
+ },
+ {
+  "qid": "Q5825418",
+  "title_ru": null,
+  "title_orig": "El jorobadito",
+  "author_qid": "Q188838",
+  "author": "Роберто Арльт",
+  "year": 1933,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5981187",
+  "title_ru": null,
+  "title_orig": "The Seven Madmen",
+  "author_qid": "Q188838",
+  "author": "Роберто Арльт",
+  "year": 1929,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q6683419",
+  "title_ru": null,
+  "title_orig": "Los lanzallamas",
+  "author_qid": "Q188838",
+  "author": "Роберто Арльт",
+  "year": 1931,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q6077998",
+  "title_ru": null,
+  "title_orig": "Burnt Money",
+  "author_qid": "Q583814",
+  "author": "Рикардо Пилья",
+  "year": 1997,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5917781",
+  "title_ru": null,
+  "title_orig": "How I Became a Nun",
+  "author_qid": "Q166590",
+  "author": "Сесар Айра",
+  "year": 1993,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q55389559",
+  "title_ru": null,
+  "title_orig": "3 Novels by César Aira",
+  "author_qid": "Q166590",
+  "author": "Сесар Айра",
+  "year": 2018,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q102312035",
+  "title_ru": null,
+  "title_orig": "Let us dream",
+  "author_qid": "Q450675",
+  "author": "Франциск",
+  "year": 2020,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q35760"
+  ]
+ },
+ {
+  "qid": "Q123166191",
+  "title_ru": null,
+  "title_orig": "From the poorest to the Pope, from the Pope to the world",
+  "author_qid": "Q450675",
+  "author": "Франциск",
+  "year": 2022,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q178651"
+  ]
+ },
+ {
+  "qid": "Q112181388",
+  "title_ru": null,
+  "title_orig": "Autobiografía de Irene",
+  "author_qid": "Q442829",
+  "author": "Сильвина Окампо",
+  "year": 1948,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5966785",
+  "title_ru": null,
+  "title_orig": "The Fury and other stories",
+  "author_qid": "Q442829",
+  "author": "Сильвина Окампо",
+  "year": 1959,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q5971288",
+  "title_ru": null,
+  "title_orig": "The Repetitions and other unpublished stories",
+  "author_qid": "Q442829",
+  "author": "Сильвина Окампо",
+  "year": 2006,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q18417594",
+  "title_ru": null,
+  "title_orig": "And so on",
+  "author_qid": "Q442829",
+  "author": "Сильвина Окампо",
+  "year": 1987,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7721832",
+  "title_ru": null,
+  "title_orig": "The Celestial Plot",
+  "author_qid": "Q298035",
+  "author": "Адольфо Биой Касарес",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3879844",
+  "title_ru": null,
+  "title_orig": "Nuevos Cuentos de Bustos Domecq",
+  "author_qid": "Q298035",
+  "author": "Адольфо Биой Касарес",
+  "year": 1977,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q25386096",
+  "title_ru": "Коварный снег",
+  "title_orig": "Коварный снег",
+  "author_qid": "Q298035",
+  "author": "Адольфо Биой Касарес",
+  "year": 1944,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q28517229",
+  "title_ru": "Мечта героев",
+  "title_orig": "The Dream of Heroes",
+  "author_qid": "Q298035",
+  "author": "Адольфо Биой Касарес",
+  "year": 1954,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q1057172"
+  ]
+ },
+ {
+  "qid": "Q6827052",
+  "title_ru": null,
+  "title_orig": "Mi defensa",
+  "author_qid": "Q254041",
+  "author": "Доминго Фаустино Сармьенто",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5984860",
+  "title_ru": null,
+  "title_orig": "Lunario sentimental",
+  "author_qid": "Q188875",
+  "author": "Леопольдо Лугонес",
+  "year": 1909,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q124003877",
+  "title_ru": null,
+  "title_orig": "El libro de los paisajes",
+  "author_qid": "Q188875",
+  "author": "Леопольдо Лугонес",
+  "year": 1917,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q482"
+  ]
+ },
+ {
+  "qid": "Q19411408",
+  "title_ru": null,
+  "title_orig": "A muerte",
+  "author_qid": "Q188875",
+  "author": "Леопольдо Лугонес",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q21098708",
+  "title_ru": null,
+  "title_orig": "Las ciudades",
+  "author_qid": "Q188875",
+  "author": "Леопольдо Лугонес",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q482"
+  ]
+ },
+ {
+  "qid": "Q51225806",
+  "title_ru": null,
+  "title_orig": "The Sixty-Five Years of Washington",
+  "author_qid": "Q712518",
+  "author": "Хуан Хосе Саэр",
+  "year": 1986,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q19492943",
+  "title_ru": null,
+  "title_orig": "Verano",
+  "author_qid": "Q629931",
+  "author": "Рикардо Гуиральдес",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q482"
+  ]
+ },
+ {
+  "qid": "Q5967087",
+  "title_ru": null,
+  "title_orig": "La isla desierta",
+  "author_qid": "Q188838",
+  "author": "Роберто Арльт",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q19857008",
+  "title_ru": null,
+  "title_orig": "Saverio, el cruel",
+  "author_qid": "Q188838",
+  "author": "Роберто Арльт",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q15805791",
+  "title_ru": null,
+  "title_orig": "The Nights of Flores",
+  "author_qid": "Q166590",
+  "author": "Сесар Айра",
+  "year": 2004,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q25415070",
+  "title_ru": null,
+  "title_orig": "The Proof",
+  "author_qid": "Q166590",
+  "author": "Сесар Айра",
+  "year": 1992,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q41663768",
+  "title_ru": null,
+  "title_orig": "The Literary Conference",
+  "author_qid": "Q166590",
+  "author": "Сесар Айра",
+  "year": 1997,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q135192101",
+  "title_ru": null,
+  "title_orig": "Shantytown",
+  "author_qid": "Q166590",
+  "author": "Сесар Айра",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q104412945",
+  "title_ru": null,
+  "title_orig": "Little Eyes",
+  "author_qid": "Q7408607",
+  "author": "Саманта Швеблин",
+  "year": 2018,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q16575965"
+  ]
+ },
+ {
+  "qid": "Q104413654",
+  "title_ru": null,
+  "title_orig": "Seven Empty Houses",
+  "author_qid": "Q7408607",
+  "author": "Саманта Швеблин",
+  "year": 2015,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q104413806",
+  "title_ru": null,
+  "title_orig": "El núcleo del disturbio",
+  "author_qid": "Q7408607",
+  "author": "Саманта Швеблин",
+  "year": 2002,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q138638401",
+  "title_ru": null,
+  "title_orig": "Good and Evil and Other Stories",
+  "author_qid": "Q7408607",
+  "author": "Саманта Швеблин",
+  "year": 2025,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5595389",
+  "title_ru": null,
+  "title_orig": "Grandes y pequeños hombres del Plata",
+  "author_qid": "Q722738",
+  "author": "Хуан Баутиста Альберди",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q16385578",
+  "title_ru": null,
+  "title_orig": "El espíritu de la música",
+  "author_qid": "Q722738",
+  "author": "Хуан Баутиста Альберди",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q16385583",
+  "title_ru": null,
+  "title_orig": "Elementos de derecho público provincial Argentino",
+  "author_qid": "Q722738",
+  "author": "Хуан Баутиста Альберди",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q16385738",
+  "title_ru": null,
+  "title_orig": "Fragmento preliminar al estudio del derecho",
+  "author_qid": "Q722738",
+  "author": "Хуан Баутиста Альберди",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q16386966",
+  "title_ru": null,
+  "title_orig": "Memoria descriptiva sobre Tucumán",
+  "author_qid": "Q722738",
+  "author": "Хуан Баутиста Альберди",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q16909182",
+  "title_ru": null,
+  "title_orig": "Sobre la conveniencia de un Congreso General Americano",
+  "author_qid": "Q722738",
+  "author": "Хуан Баутиста Альберди",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q103417266",
+  "title_ru": null,
+  "title_orig": "The Waves",
+  "author_qid": "Q442829",
+  "author": "Сильвина Окампо",
+  "year": 1959,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": [
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q111798687",
+  "title_ru": null,
+  "title_orig": "Campaña en el Ejército Grande",
+  "author_qid": "Q254041",
+  "author": "Доминго Фаустино Сармьенто",
+  "year": 1852,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q42193947",
+  "title_ru": null,
+  "title_orig": "El otro rostro del peronismo",
+  "author_qid": "Q186630",
+  "author": "Эрнесто Сабато",
+  "year": 1956,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q19424303",
+  "title_ru": null,
+  "title_orig": "Cuentos (Lugones)",
+  "author_qid": "Q188875",
+  "author": "Леопольдо Лугонес",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q123943147",
+  "title_ru": null,
+  "title_orig": "Olas grises",
+  "author_qid": "Q188875",
+  "author": "Леопольдо Лугонес",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q124004067",
+  "title_ru": null,
+  "title_orig": "Nocturno",
+  "author_qid": "Q188875",
+  "author": "Леопольдо Лугонес",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q124004114",
+  "title_ru": null,
+  "title_orig": "Nieve florida",
+  "author_qid": "Q188875",
+  "author": "Леопольдо Лугонес",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q130489039",
+  "title_ru": null,
+  "title_orig": "Regal lemon tree",
+  "author_qid": "Q712518",
+  "author": "Хуан Хосе Саэр",
+  "year": 1974,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q130538876",
+  "title_ru": null,
+  "title_orig": "El entenado",
+  "author_qid": "Q712518",
+  "author": "Хуан Хосе Саэр",
+  "year": 1983,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q124036658",
+  "title_ru": null,
+  "title_orig": "Nada de todo esto",
+  "author_qid": "Q7408607",
+  "author": "Саманта Швеблин",
+  "year": 2015,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q124036659",
+  "title_ru": null,
+  "title_orig": "Mis padres y mis hijos",
+  "author_qid": "Q7408607",
+  "author": "Саманта Швеблин",
+  "year": 2015,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q124036660",
+  "title_ru": null,
+  "title_orig": "Pasa siempre en esta casa",
+  "author_qid": "Q7408607",
+  "author": "Саманта Швеблин",
+  "year": 2015,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q124036661",
+  "title_ru": null,
+  "title_orig": "La respiración cavernaria",
+  "author_qid": "Q7408607",
+  "author": "Саманта Швеблин",
+  "year": 2015,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ }
+]

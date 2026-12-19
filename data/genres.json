@@ -1,0 +1,52 @@
+[
+ {
+  "qid": "Q3236984",
+  "name_ru": "Поэзия эпохи Тан",
+  "parent_qid": null
+ },
+ {
+  "qid": "Q35760",
+  "name_ru": "эссе",
+  "parent_qid": null
+ },
+ {
+  "qid": "Q40831",
+  "name_ru": "комедия",
+  "parent_qid": null
+ },
+ {
+  "qid": "Q36279",
+  "name_ru": "биография",
+  "parent_qid": null
+ },
+ {
+  "qid": "Q182357",
+  "name_ru": "лирическая поэзия",
+  "parent_qid": null
+ },
+ {
+  "qid": "Q27801",
+  "name_ru": "документальная литература",
+  "parent_qid": null
+ },
+ {
+  "qid": "Q4184",
+  "name_ru": "автобиография",
+  "parent_qid": "Q36279"
+ },
+ {
+  "qid": "Q16933953",
+  "name_ru": "Ming poetry",
+  "parent_qid": null
+ },
+ {
+  "qid": "Q11163999",
+  "name_ru": "детская и подростковая литература",
+  "parent_qid": null
+ },
+ {
+  "qid": "Q131539",
+  "name_ru": "детская литература",
+  "parent_qid": "Q11163999"
+ }
+]

@@ -1,0 +1,153 @@
+[
+ {
+  "qid": "Q1914492",
+  "title_ru": null,
+  "title_orig": "Mayombe",
+  "author_qid": "Q736858",
+  "author": "Пепетела",
+  "year": 1980,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": [
+   "Q59126"
+  ]
+ },
+ {
+  "qid": "Q30504849",
+  "title_ru": "Общая теория забвения",
+  "title_orig": "A General Theory of Oblivion",
+  "author_qid": "Q363927",
+  "author": "Жозе Эдуардо Агуалуза",
+  "year": 2012,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4657068",
+  "title_ru": null,
+  "title_orig": "A Gloriosa Família",
+  "author_qid": "Q736858",
+  "author": "Пепетела",
+  "year": 1997,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q13582562",
+  "title_ru": null,
+  "title_orig": "Muana Puó",
+  "author_qid": "Q736858",
+  "author": "Пепетела",
+  "year": 1978,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q6945396",
+  "title_ru": null,
+  "title_orig": "My Father's Wives",
+  "author_qid": "Q363927",
+  "author": "Жозе Эдуардо Агуалуза",
+  "year": 2007,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q18281139",
+  "title_ru": null,
+  "title_orig": "Transparent City",
+  "author_qid": "Q573151",
+  "author": "Онджаки",
+  "year": 2010,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q125396700",
+  "title_ru": null,
+  "title_orig": "The utopia generation",
+  "author_qid": "Q736858",
+  "author": "Пепетела",
+  "year": 1992,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q10335895",
+  "title_ru": null,
+  "title_orig": "Creole",
+  "author_qid": "Q363927",
+  "author": "Жозе Эдуардо Агуалуза",
+  "year": 2002,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q10339922",
+  "title_ru": null,
+  "title_orig": "The Book of Chameleons",
+  "author_qid": "Q363927",
+  "author": "Жозе Эдуардо Агуалуза",
+  "year": 2004,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q18246737",
+  "title_ru": null,
+  "title_orig": "Rainy Season",
+  "author_qid": "Q363927",
+  "author": "Жозе Эдуардо Агуалуза",
+  "year": 2003,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q1196408"
+  ]
+ },
+ {
+  "qid": "Q19833197",
+  "title_ru": null,
+  "title_orig": "Blood Diamonds: Corruption and Torture in Angola",
+  "author_qid": "Q1029480",
+  "author": "Rafael Marques de Morais",
+  "year": 2011,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q141601270",
+  "title_ru": null,
+  "title_orig": "The Return of the Water Spirit",
+  "author_qid": "Q736858",
+  "author": "Пепетела",
+  "year": 1995,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": [
+   "Q38072107"
+  ]
+ },
+ {
+  "qid": "Q141601289",
+  "title_ru": null,
+  "title_orig": "Good Morning Comrades",
+  "author_qid": "Q573151",
+  "author": "Онджаки",
+  "year": 2003,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": [
+   "Q136472"
+  ]
+ }
+]

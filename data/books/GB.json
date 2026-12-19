@@ -1,0 +1,2387 @@
+[
+ {
+  "qid": "Q43361",
+  "title_ru": "Гарри Поттер и философский камень",
+  "title_orig": "Harry Potter and the Philosopher's Stone",
+  "author_qid": "Q34660",
+  "author": "Джоан Роулинг",
+  "year": 1997,
+  "sitelinks": 105,
+  "reason": "author",
+  "genres": [
+   "Q111984153",
+   "Q132311",
+   "Q21802675"
+  ]
+ },
+ {
+  "qid": "Q47209",
+  "title_ru": "Гарри Поттер и Тайная комната",
+  "title_orig": "Harry Potter and the Chamber of Secrets",
+  "author_qid": "Q34660",
+  "author": "Джоан Роулинг",
+  "year": 1998,
+  "sitelinks": 98,
+  "reason": "author",
+  "genres": [
+   "Q111984153",
+   "Q132311",
+   "Q21802675"
+  ]
+ },
+ {
+  "qid": "Q47598",
+  "title_ru": "Гарри Поттер и узник Азкабана",
+  "title_orig": "Harry Potter and the Prisoner of Azkaban",
+  "author_qid": "Q34660",
+  "author": "Джоан Роулинг",
+  "year": 1999,
+  "sitelinks": 93,
+  "reason": "author",
+  "genres": [
+   "Q111984153",
+   "Q132311",
+   "Q21802675"
+  ]
+ },
+ {
+  "qid": "Q80817",
+  "title_ru": "Гарри Поттер и Орден Феникса",
+  "title_orig": "Harry Potter and the Order of the Phoenix",
+  "author_qid": "Q34660",
+  "author": "Джоан Роулинг",
+  "year": 2003,
+  "sitelinks": 93,
+  "reason": "author",
+  "genres": [
+   "Q111984153",
+   "Q132311",
+   "Q21802675"
+  ]
+ },
+ {
+  "qid": "Q46751",
+  "title_ru": "Гарри Поттер и Кубок огня",
+  "title_orig": "Harry Potter and the Goblet of Fire",
+  "author_qid": "Q34660",
+  "author": "Джоан Роулинг",
+  "year": 2000,
+  "sitelinks": 91,
+  "reason": "author",
+  "genres": [
+   "Q111984153",
+   "Q132311",
+   "Q21802675"
+  ]
+ },
+ {
+  "qid": "Q46887",
+  "title_ru": "Гарри Поттер и Принц-полукровка",
+  "title_orig": "Harry Potter and the Half-Blood Prince",
+  "author_qid": "Q34660",
+  "author": "Джоан Роулинг",
+  "year": 2005,
+  "sitelinks": 91,
+  "reason": "author",
+  "genres": [
+   "Q111984153",
+   "Q132311",
+   "Q21802675"
+  ]
+ },
+ {
+  "qid": "Q46758",
+  "title_ru": "Гарри Поттер и Дары Смерти",
+  "title_orig": "Harry Potter and the Deathly Hallows",
+  "author_qid": "Q34660",
+  "author": "Джоан Роулинг",
+  "year": null,
+  "sitelinks": 89,
+  "reason": "author",
+  "genres": [
+   "Q111984153",
+   "Q132311",
+   "Q21802675"
+  ]
+ },
+ {
+  "qid": "Q191949",
+  "title_ru": "О, дивный новый мир",
+  "title_orig": "Brave New World",
+  "author_qid": "Q81447",
+  "author": "Олдос Хаксли",
+  "year": 1932,
+  "sitelinks": 74,
+  "reason": "author",
+  "genres": [
+   "Q15062348",
+   "Q170539",
+   "Q20737414",
+   "Q2254211",
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q271764",
+  "title_ru": "Повелитель мух",
+  "title_orig": "Lord of the Flies",
+  "author_qid": "Q44183",
+  "author": "Уильям Голдинг",
+  "year": 1954,
+  "sitelinks": 62,
+  "reason": "author",
+  "genres": [
+   "Q111984153",
+   "Q15062348",
+   "Q24925",
+   "Q279060",
+   "Q2839016"
+  ]
+ },
+ {
+  "qid": "Q471726",
+  "title_ru": "Краткая история времени",
+  "title_orig": "A Brief History of Time",
+  "author_qid": "Q17714",
+  "author": "Стивен Хокинг",
+  "year": 1988,
+  "sitelinks": 59,
+  "reason": "author",
+  "genres": [
+   "Q35760",
+   "Q995600"
+  ]
+ },
+ {
+  "qid": "Q485093",
+  "title_ru": "Лев, колдунья и платяной шкаф",
+  "title_orig": "The Lion, the Witch, and the Wardrobe",
+  "author_qid": "Q9204",
+  "author": "Клайв Стейплз Льюис",
+  "year": 1950,
+  "sitelinks": 57,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q56451354"
+  ]
+ },
+ {
+  "qid": "Q194424",
+  "title_ru": "Фантастические звери и места их обитания",
+  "title_orig": "Fantastic Beasts and Where to Find Them",
+  "author_qid": "Q34660",
+  "author": "Джоан Роулинг",
+  "year": 2001,
+  "sitelinks": 55,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q83790"
+  ]
+ },
+ {
+  "qid": "Q165068",
+  "title_ru": "Сказки барда Бидля",
+  "title_orig": "The Tales of Beedle the Bard",
+  "author_qid": "Q34660",
+  "author": "Джоан Роулинг",
+  "year": 2008,
+  "sitelinks": 54,
+  "reason": "author",
+  "genres": [
+   "Q131539",
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q192258",
+  "title_ru": "Квиддич с древности до наших дней",
+  "title_orig": "Quidditch Through the Ages",
+  "author_qid": "Q34660",
+  "author": "Джоан Роулинг",
+  "year": 2001,
+  "sitelinks": 50,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q8253"
+  ]
+ },
+ {
+  "qid": "Q218950",
+  "title_ru": "Принц Каспиан",
+  "title_orig": "Prince Caspian",
+  "author_qid": "Q9204",
+  "author": "Клайв Стейплз Льюис",
+  "year": 1951,
+  "sitelinks": 49,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q326439",
+   "Q56451354"
+  ]
+ },
+ {
+  "qid": "Q3107329",
+  "title_ru": "Автостопом по галактике",
+  "title_orig": "The Hitchhiker's Guide to the Galaxy",
+  "author_qid": "Q42",
+  "author": "Дуглас Адамс",
+  "year": 1979,
+  "sitelinks": 46,
+  "reason": "author",
+  "genres": [
+   "Q24925",
+   "Q2561390",
+   "Q761469"
+  ]
+ },
+ {
+  "qid": "Q477831",
+  "title_ru": "Племянник чародея",
+  "title_orig": "The Magician's Nephew",
+  "author_qid": "Q9204",
+  "author": "Клайв Стейплз Льюис",
+  "year": 1955,
+  "sitelinks": 46,
+  "reason": "author",
+  "genres": [
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q750670",
+  "title_ru": "Любовник леди Чаттерлей",
+  "title_orig": "Lady Chatterley's Lover",
+  "author_qid": "Q34970",
+  "author": "Дэвид Герберт Лоуренс",
+  "year": 1928,
+  "sitelinks": 46,
+  "reason": "author",
+  "genres": [
+   "Q1191618",
+   "Q747483"
+  ]
+ },
+ {
+  "qid": "Q478016",
+  "title_ru": "На маяк",
+  "title_orig": "To the Lighthouse",
+  "author_qid": "Q40909",
+  "author": "Вирджиния Вулф",
+  "year": 1927,
+  "sitelinks": 44,
+  "reason": "author",
+  "genres": [
+   "Q101240581",
+   "Q971480"
+  ]
+ },
+ {
+  "qid": "Q157360",
+  "title_ru": "Конь и его мальчик",
+  "title_orig": "The Horse and His Boy",
+  "author_qid": "Q9204",
+  "author": "Клайв Стейплз Льюис",
+  "year": 1954,
+  "sitelinks": 43,
+  "reason": "author",
+  "genres": [
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q752584",
+  "title_ru": "Миссис Дэллоуэй",
+  "title_orig": "Mrs Dalloway",
+  "author_qid": "Q40909",
+  "author": "Вирджиния Вулф",
+  "year": 1925,
+  "sitelinks": 42,
+  "reason": "author",
+  "genres": [
+   "Q101240581",
+   "Q971480"
+  ]
+ },
+ {
+  "qid": "Q331656",
+  "title_ru": "Покоритель зари, или Плавание на край света",
+  "title_orig": "The Voyage of the Dawn Treader",
+  "author_qid": "Q9204",
+  "author": "Клайв Стейплз Льюис",
+  "year": 1952,
+  "sitelinks": 42,
+  "reason": "author",
+  "genres": [
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q331669",
+  "title_ru": "Серебряное кресло",
+  "title_orig": "The Silver Chair",
+  "author_qid": "Q9204",
+  "author": "Клайв Стейплз Льюис",
+  "year": 1953,
+  "sitelinks": 42,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q326439",
+   "Q56451354"
+  ]
+ },
+ {
+  "qid": "Q289130",
+  "title_ru": "Последняя битва",
+  "title_orig": "The Last Battle",
+  "author_qid": "Q9204",
+  "author": "Клайв Стейплз Льюис",
+  "year": 1956,
+  "sitelinks": 40,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q326439",
+   "Q56451354"
+  ]
+ },
+ {
+  "qid": "Q1047711",
+  "title_ru": "Казино «Рояль»",
+  "title_orig": "Casino Royale",
+  "author_qid": "Q82104",
+  "author": "Ян Флеминг",
+  "year": 1953,
+  "sitelinks": 39,
+  "reason": "author",
+  "genres": [
+   "Q20664331",
+   "Q5937792"
+  ]
+ },
+ {
+  "qid": "Q649409",
+  "title_ru": "Тэсс из рода д’Эрбервиллей",
+  "title_orig": "Tess of the d'Urbervilles",
+  "author_qid": "Q132805",
+  "author": "Томас Харди",
+  "year": 1891,
+  "sitelinks": 37,
+  "reason": "author",
+  "genres": [
+   "Q740919",
+   "Q80930"
+  ]
+ },
+ {
+  "qid": "Q1052459",
+  "title_ru": "Благие знамения",
+  "title_orig": "Good Omens",
+  "author_qid": "Q46248",
+  "author": "Терри Пратчетт",
+  "year": 1990,
+  "sitelinks": 33,
+  "reason": "author",
+  "genres": [
+   "Q1188977",
+   "Q120706000",
+   "Q121389176",
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q32136",
+  "title_ru": "Цвет волшебства",
+  "title_orig": "The Colour of Magic",
+  "author_qid": "Q46248",
+  "author": "Терри Пратчетт",
+  "year": 1983,
+  "sitelinks": 32,
+  "reason": "author",
+  "genres": [
+   "Q120706000",
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q741222",
+  "title_ru": "Свидание с Рамой",
+  "title_orig": "Rendezvous with Rama",
+  "author_qid": "Q47087",
+  "author": "Артур Чарльз Кларк",
+  "year": 1973,
+  "sitelinks": 31,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q835341",
+  "title_ru": "2001: Космическая одиссея",
+  "title_orig": "2001: A Space Odyssey",
+  "author_qid": "Q47087",
+  "author": "Артур Чарльз Кларк",
+  "year": 1968,
+  "sitelinks": 31,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q721",
+  "title_ru": "Жизнь, Вселенная и всё остальное",
+  "title_orig": "Life, the Universe and Everything",
+  "author_qid": "Q42",
+  "author": "Дуглас Адамс",
+  "year": 1982,
+  "sitelinks": 31,
+  "reason": "author",
+  "genres": [
+   "Q121389176",
+   "Q132311",
+   "Q24925",
+   "Q761469"
+  ]
+ },
+ {
+  "qid": "Q1629456",
+  "title_ru": "Орландо",
+  "title_orig": "Orlando: A Biography",
+  "author_qid": "Q40909",
+  "author": "Вирджиния Вулф",
+  "year": 1928,
+  "sitelinks": 30,
+  "reason": "author",
+  "genres": [
+   "Q128758",
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q578895",
+  "title_ru": "Ресторан «У конца Вселенной»",
+  "title_orig": "The Restaurant at the End of the Universe",
+  "author_qid": "Q42",
+  "author": "Дуглас Адамс",
+  "year": 1980,
+  "sitelinks": 30,
+  "reason": "author",
+  "genres": [
+   "Q24925",
+   "Q2561390",
+   "Q761469"
+  ]
+ },
+ {
+  "qid": "Q26541",
+  "title_ru": "Доктор Но",
+  "title_orig": "Dr. No",
+  "author_qid": "Q82104",
+  "author": "Ян Флеминг",
+  "year": 1958,
+  "sitelinks": 30,
+  "reason": "author",
+  "genres": [
+   "Q20664331",
+   "Q5937792"
+  ]
+ },
+ {
+  "qid": "Q1165753",
+  "title_ru": "Из России с любовью",
+  "title_orig": "From Russia, with Love",
+  "author_qid": "Q82104",
+  "author": "Ян Флеминг",
+  "year": 1957,
+  "sitelinks": 30,
+  "reason": "author",
+  "genres": [
+   "Q20664331"
+  ]
+ },
+ {
+  "qid": "Q368432",
+  "title_ru": "Живи и дай умереть",
+  "title_orig": "Live and Let Die",
+  "author_qid": "Q82104",
+  "author": "Ян Флеминг",
+  "year": 1954,
+  "sitelinks": 29,
+  "reason": "author",
+  "genres": [
+   "Q20664331",
+   "Q5937792"
+  ]
+ },
+ {
+  "qid": "Q659731",
+  "title_ru": "Бриллианты вечны",
+  "title_orig": "Diamonds Are Forever",
+  "author_qid": "Q82104",
+  "author": "Ян Флеминг",
+  "year": 1956,
+  "sitelinks": 29,
+  "reason": "author",
+  "genres": [
+   "Q20664331",
+   "Q5937792"
+  ]
+ },
+ {
+  "qid": "Q80771",
+  "title_ru": "Сыновья и любовники",
+  "title_orig": "Sons and Lovers",
+  "author_qid": "Q34970",
+  "author": "Дэвид Герберт Лоуренс",
+  "year": 1913,
+  "sitelinks": 29,
+  "reason": "author",
+  "genres": [
+   "Q3056541"
+  ]
+ },
+ {
+  "qid": "Q466057",
+  "title_ru": "Конец детства",
+  "title_orig": "Childhood's End",
+  "author_qid": "Q47087",
+  "author": "Артур Чарльз Кларк",
+  "year": 1953,
+  "sitelinks": 28,
+  "reason": "author",
+  "genres": [
+   "Q15062360",
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q469969",
+  "title_ru": "Безумная звезда",
+  "title_orig": "The Light Fantastic",
+  "author_qid": "Q46248",
+  "author": "Терри Пратчетт",
+  "year": 1986,
+  "sitelinks": 28,
+  "reason": "author",
+  "genres": [
+   "Q120706000",
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q1777426",
+  "title_ru": "Голдфингер",
+  "title_orig": "Goldfinger",
+  "author_qid": "Q82104",
+  "author": "Ян Флеминг",
+  "year": 1959,
+  "sitelinks": 27,
+  "reason": "author",
+  "genres": [
+   "Q20664331",
+   "Q5937792"
+  ]
+ },
+ {
+  "qid": "Q843400",
+  "title_ru": "Мор, ученик Смерти",
+  "title_orig": "Mort",
+  "author_qid": "Q46248",
+  "author": "Терри Пратчетт",
+  "year": 1987,
+  "sitelinks": 26,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q5977103"
+  ]
+ },
+ {
+  "qid": "Q1751752",
+  "title_ru": "2010: Одиссея Два",
+  "title_orig": "2010: Odyssey Two",
+  "author_qid": "Q47087",
+  "author": "Артур Чарльз Кларк",
+  "year": 1982,
+  "sitelinks": 25,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q5642996",
+  "title_ru": "Вдали от обезумевшей толпы",
+  "title_orig": "Far from the Madding Crowd",
+  "author_qid": "Q132805",
+  "author": "Томас Харди",
+  "year": 1874,
+  "sitelinks": 25,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q1765450",
+  "title_ru": "Вещие сестрички",
+  "title_orig": "Wyrd Sisters",
+  "author_qid": "Q46248",
+  "author": "Терри Пратчетт",
+  "year": 1988,
+  "sitelinks": 25,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q5977103"
+  ]
+ },
+ {
+  "qid": "Q187655",
+  "title_ru": "В основном безвредна",
+  "title_orig": "Mostly Harmless",
+  "author_qid": "Q42",
+  "author": "Дуглас Адамс",
+  "year": 1992,
+  "sitelinks": 24,
+  "reason": "author",
+  "genres": [
+   "Q24925",
+   "Q2561390",
+   "Q761469"
+  ]
+ },
+ {
+  "qid": "Q1952957",
+  "title_ru": "Шаровая молния",
+  "title_orig": "Thunderball",
+  "author_qid": "Q82104",
+  "author": "Ян Флеминг",
+  "year": 1961,
+  "sitelinks": 24,
+  "reason": "author",
+  "genres": [
+   "Q20664331",
+   "Q5937792"
+  ]
+ },
+ {
+  "qid": "Q1217475",
+  "title_ru": "Волны",
+  "title_orig": "The Waves",
+  "author_qid": "Q40909",
+  "author": "Вирджиния Вулф",
+  "year": 1931,
+  "sitelinks": 23,
+  "reason": "author",
+  "genres": [
+   "Q1384425"
+  ]
+ },
+ {
+  "qid": "Q853442",
+  "title_ru": "Творцы заклинаний",
+  "title_orig": "Equal Rites",
+  "author_qid": "Q46248",
+  "author": "Терри Пратчетт",
+  "year": 1987,
+  "sitelinks": 23,
+  "reason": "author",
+  "genres": [
+   "Q120706000",
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q1994576",
+  "title_ru": "Мрачный Жнец",
+  "title_orig": "Reaper Man",
+  "author_qid": "Q46248",
+  "author": "Терри Пратчетт",
+  "year": 1991,
+  "sitelinks": 23,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q5977103"
+  ]
+ },
+ {
+  "qid": "Q2020225",
+  "title_ru": "Посох и шляпа",
+  "title_orig": "Sourcery",
+  "author_qid": "Q46248",
+  "author": "Терри Пратчетт",
+  "year": 1988,
+  "sitelinks": 23,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q5977103"
+  ]
+ },
+ {
+  "qid": "Q2078564",
+  "title_ru": "Стража! Стража!",
+  "title_orig": "Guards! Guards!",
+  "author_qid": "Q46248",
+  "author": "Терри Пратчетт",
+  "year": 1989,
+  "sitelinks": 23,
+  "reason": "author",
+  "genres": [
+   "Q1637212"
+  ]
+ },
+ {
+  "qid": "Q1215450",
+  "title_ru": "Двери восприятия",
+  "title_orig": "The Doors of Perception",
+  "author_qid": "Q81447",
+  "author": "Олдос Хаксли",
+  "year": 1954,
+  "sitelinks": 22,
+  "reason": "author",
+  "genres": [
+   "Q35760"
+  ]
+ },
+ {
+  "qid": "Q1042294",
+  "title_ru": "Всего хорошего, и спасибо за рыбу!",
+  "title_orig": "So Long, and Thanks for All the Fish",
+  "author_qid": "Q42",
+  "author": "Дуглас Адамс",
+  "year": 1984,
+  "sitelinks": 22,
+  "reason": "author",
+  "genres": [
+   "Q121389176",
+   "Q24925",
+   "Q761469"
+  ]
+ },
+ {
+  "qid": "Q2267287",
+  "title_ru": "Письма Баламута",
+  "title_orig": "The Screwtape Letters",
+  "author_qid": "Q9204",
+  "author": "Клайв Стейплз Льюис",
+  "year": 1942,
+  "sitelinks": 22,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q465821"
+  ]
+ },
+ {
+  "qid": "Q161191",
+  "title_ru": "Только для ваших глаз",
+  "title_orig": "For Your Eyes Only",
+  "author_qid": "Q82104",
+  "author": "Ян Флеминг",
+  "year": 1960,
+  "sitelinks": 22,
+  "reason": "author",
+  "genres": [
+   "Q20664331",
+   "Q20664530"
+  ]
+ },
+ {
+  "qid": "Q1199651",
+  "title_ru": "Тихий американец",
+  "title_orig": "The Quiet American",
+  "author_qid": "Q128560",
+  "author": "Грэм Грин",
+  "year": 1955,
+  "sitelinks": 22,
+  "reason": "author",
+  "genres": [
+   "Q908667"
+  ]
+ },
+ {
+  "qid": "Q1307144",
+  "title_ru": "Мелкие боги",
+  "title_orig": "Small Gods",
+  "author_qid": "Q46248",
+  "author": "Терри Пратчетт",
+  "year": 1992,
+  "sitelinks": 22,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q5977103"
+  ]
+ },
+ {
+  "qid": "Q212718",
+  "title_ru": "2061: Одиссея Три",
+  "title_orig": "2061: Odyssey Three",
+  "author_qid": "Q47087",
+  "author": "Артур Чарльз Кларк",
+  "year": 1987,
+  "sitelinks": 21,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q223784",
+  "title_ru": "3001: Последняя одиссея",
+  "title_orig": "3001: The Final Odyssey",
+  "author_qid": "Q47087",
+  "author": "Артур Чарльз Кларк",
+  "year": 1997,
+  "sitelinks": 20,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q386544",
+  "title_ru": "Город и звёзды",
+  "title_orig": "The City and the Stars",
+  "author_qid": "Q47087",
+  "author": "Артур Чарльз Кларк",
+  "year": 1956,
+  "sitelinks": 20,
+  "reason": "author",
+  "genres": [
+   "Q24925",
+   "Q5318627"
+  ]
+ },
+ {
+  "qid": "Q2419461",
+  "title_ru": "Остров",
+  "title_orig": "Island",
+  "author_qid": "Q81447",
+  "author": "Олдос Хаксли",
+  "year": 1962,
+  "sitelinks": 20,
+  "reason": "author",
+  "genres": [
+   "Q15062360",
+   "Q20737414",
+   "Q24925",
+   "Q7256214"
+  ]
+ },
+ {
+  "qid": "Q2343169",
+  "title_ru": "Мэр Кэстербриджа",
+  "title_orig": "The Mayor of Casterbridge",
+  "author_qid": "Q132805",
+  "author": "Томас Харди",
+  "year": 1886,
+  "sitelinks": 20,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q1544697",
+  "title_ru": "Осьминожка и Искры из глаз",
+  "title_orig": "Octopussy and The Living Daylights",
+  "author_qid": "Q82104",
+  "author": "Ян Флеминг",
+  "year": 1966,
+  "sitelinks": 20,
+  "reason": "author",
+  "genres": [
+   "Q20664331",
+   "Q5937792"
+  ]
+ },
+ {
+  "qid": "Q472368",
+  "title_ru": "Песни далёкой Земли",
+  "title_orig": "The Songs of Distant Earth",
+  "author_qid": "Q47087",
+  "author": "Артур Чарльз Кларк",
+  "year": 1986,
+  "sitelinks": 19,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q786025",
+  "title_ru": "Фонтаны рая",
+  "title_orig": "The Fountains of Paradise",
+  "author_qid": "Q47087",
+  "author": "Артур Чарльз Кларк",
+  "year": 1979,
+  "sitelinks": 19,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q2415562",
+  "title_ru": "Рама II",
+  "title_orig": "Rama II",
+  "author_qid": "Q47087",
+  "author": "Артур Чарльз Кларк",
+  "year": 1989,
+  "sitelinks": 19,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q959816",
+  "title_ru": "Человек, который был Четвергом",
+  "title_orig": "The Man Who Was Thursday",
+  "author_qid": "Q183167",
+  "author": "Гилберт Кит Честертон",
+  "year": 1908,
+  "sitelinks": 19,
+  "reason": "author",
+  "genres": [
+   "Q182015"
+  ]
+ },
+ {
+  "qid": "Q1248773",
+  "title_ru": "Джуд Незаметный",
+  "title_orig": "Jude the Obscure",
+  "author_qid": "Q132805",
+  "author": "Томас Харди",
+  "year": 1895,
+  "sitelinks": 19,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q392170",
+  "title_ru": "Переландра",
+  "title_orig": "Perelandra",
+  "author_qid": "Q9204",
+  "author": "Клайв Стейплз Льюис",
+  "year": 1943,
+  "sitelinks": 17,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q431524",
+  "title_ru": "Сила и слава",
+  "title_orig": "The Power and the Glory",
+  "author_qid": "Q128560",
+  "author": "Грэм Грин",
+  "year": 1940,
+  "sitelinks": 17,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q902712",
+  "title_ru": "Холистическое детективное агентство Дирка Джентли",
+  "title_orig": "Dirk Gently's Holistic Detective Agency",
+  "author_qid": "Q42",
+  "author": "Дуглас Адамс",
+  "year": 1987,
+  "sitelinks": 16,
+  "reason": "author",
+  "genres": [
+   "Q24925",
+   "Q2561390"
+  ]
+ },
+ {
+  "qid": "Q57546887",
+  "title_ru": "Краткие ответы на важные вопросы",
+  "title_orig": "Brief Answers to the Big Questions",
+  "author_qid": "Q17714",
+  "author": "Стивен Хокинг",
+  "year": 2018,
+  "sitelinks": 16,
+  "reason": "author",
+  "genres": [
+   "Q995600"
+  ]
+ },
+ {
+  "qid": "Q265042",
+  "title_ru": null,
+  "title_orig": "The Floating Admiral",
+  "author_qid": "Q183167",
+  "author": "Гилберт Кит Честертон",
+  "year": 1931,
+  "sitelinks": 16,
+  "reason": "author",
+  "genres": [
+   "Q5937792",
+   "Q6585139"
+  ]
+ },
+ {
+  "qid": "Q1940145",
+  "title_ru": "Волшебный автомобиль Чих-Чих-Бум-Бум",
+  "title_orig": "Chitty-Chitty-Bang-Bang",
+  "author_qid": "Q82104",
+  "author": "Ян Флеминг",
+  "year": 1964,
+  "sitelinks": 16,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q56451354"
+  ]
+ },
+ {
+  "qid": "Q1687429",
+  "title_ru": "За пределы безмолвной планеты",
+  "title_orig": "Out of the Silent Planet",
+  "author_qid": "Q9204",
+  "author": "Клайв Стейплз Льюис",
+  "year": 1938,
+  "sitelinks": 15,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q1194169",
+  "title_ru": null,
+  "title_orig": "The Caretaker",
+  "author_qid": "Q41042",
+  "author": "Гарольд Пинтер",
+  "year": null,
+  "sitelinks": 15,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q905112",
+  "title_ru": "Конец одного романа",
+  "title_orig": "The End of the Affair",
+  "author_qid": "Q128560",
+  "author": "Грэм Грин",
+  "year": 1951,
+  "sitelinks": 15,
+  "reason": "author",
+  "genres": [
+   "Q117318778"
+  ]
+ },
+ {
+  "qid": "Q2298778",
+  "title_ru": "Наш человек в Гаване",
+  "title_orig": "Our Man in Havana",
+  "author_qid": "Q128560",
+  "author": "Грэм Грин",
+  "year": 1958,
+  "sitelinks": 15,
+  "reason": "author",
+  "genres": [
+   "Q20664331"
+  ]
+ },
+ {
+  "qid": "Q2539975",
+  "title_ru": null,
+  "title_orig": "The Birthday Party",
+  "author_qid": "Q41042",
+  "author": "Гарольд Пинтер",
+  "year": 1958,
+  "sitelinks": 14,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q2443714",
+  "title_ru": "Влюблённые женщины",
+  "title_orig": "Women in Love",
+  "author_qid": "Q34970",
+  "author": "Дэвид Герберт Лоуренс",
+  "year": 1920,
+  "sitelinks": 14,
+  "reason": "author",
+  "genres": [
+   "Q101240581",
+   "Q3139891",
+   "Q971480"
+  ]
+ },
+ {
+  "qid": "Q1677745",
+  "title_ru": "Комната Джейкоба",
+  "title_orig": "Jacob's Room",
+  "author_qid": "Q40909",
+  "author": "Вирджиния Вулф",
+  "year": 1922,
+  "sitelinks": 13,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3028771",
+  "title_ru": null,
+  "title_orig": "Betrayal",
+  "author_qid": "Q41042",
+  "author": "Гарольд Пинтер",
+  "year": null,
+  "sitelinks": 13,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3288936",
+  "title_ru": "Радуга",
+  "title_orig": "The Rainbow",
+  "author_qid": "Q34970",
+  "author": "Дэвид Герберт Лоуренс",
+  "year": 1915,
+  "sitelinks": 13,
+  "reason": "author",
+  "genres": [
+   "Q870452"
+  ]
+ },
+ {
+  "qid": "Q119246",
+  "title_ru": "Контрапункт",
+  "title_orig": "Point Counter Point",
+  "author_qid": "Q81447",
+  "author": "Олдос Хаксли",
+  "year": 1928,
+  "sitelinks": 12,
+  "reason": "author",
+  "genres": [
+   "Q286328",
+   "Q512207",
+   "Q740919"
+  ]
+ },
+ {
+  "qid": "Q599198",
+  "title_ru": null,
+  "title_orig": "The Voyage Out",
+  "author_qid": "Q40909",
+  "author": "Вирджиния Вулф",
+  "year": 1915,
+  "sitelinks": 12,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q1610831",
+  "title_ru": null,
+  "title_orig": "Night and Day",
+  "author_qid": "Q40909",
+  "author": "Вирджиния Вулф",
+  "year": 1919,
+  "sitelinks": 12,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q1199348",
+  "title_ru": "Долгое чаепитие",
+  "title_orig": "The Long Dark Tea-Time of the Soul",
+  "author_qid": "Q42",
+  "author": "Дуглас Адамс",
+  "year": 1988,
+  "sitelinks": 12,
+  "reason": "author",
+  "genres": [
+   "Q132311",
+   "Q24925",
+   "Q2561390"
+  ]
+ },
+ {
+  "qid": "Q5224371",
+  "title_ru": "Новые приключения великолепной пятёрки",
+  "title_orig": "Five Go Adventuring Again",
+  "author_qid": "Q192069",
+  "author": "Энид Мэри Блайтон",
+  "year": 1943,
+  "sitelinks": 11,
+  "reason": "author",
+  "genres": [
+   "Q21802675",
+   "Q6585139"
+  ]
+ },
+ {
+  "qid": "Q468135",
+  "title_ru": "Лосось сомнений",
+  "title_orig": "The Salmon of Doubt",
+  "author_qid": "Q42",
+  "author": "Дуглас Адамс",
+  "year": 2002,
+  "sitelinks": 10,
+  "reason": "author",
+  "genres": [
+   "Q24925",
+   "Q2561390"
+  ]
+ },
+ {
+  "qid": "Q21532983",
+  "title_ru": "Моя краткая история",
+  "title_orig": "My Brief History",
+  "author_qid": "Q17714",
+  "author": "Стивен Хокинг",
+  "year": 2013,
+  "sitelinks": 10,
+  "reason": "author",
+  "genres": [
+   "Q112983",
+   "Q4184"
+  ]
+ },
+ {
+  "qid": "Q141568",
+  "title_ru": null,
+  "title_orig": "The Return of the Native",
+  "author_qid": "Q132805",
+  "author": "Томас Харди",
+  "year": 1878,
+  "sitelinks": 10,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q2056663",
+  "title_ru": "Брайтонский леденец",
+  "title_orig": "Brighton Rock",
+  "author_qid": "Q128560",
+  "author": "Грэм Грин",
+  "year": 1938,
+  "sitelinks": 10,
+  "reason": "author",
+  "genres": [
+   "Q1940294",
+   "Q5937792"
+  ]
+ },
+ {
+  "qid": "Q5456239",
+  "title_ru": "Тайна секретной лаборатории",
+  "title_orig": "Five on Kirrin Island Again",
+  "author_qid": "Q192069",
+  "author": "Энид Мэри Блайтон",
+  "year": 1947,
+  "sitelinks": 10,
+  "reason": "author",
+  "genres": [
+   "Q21802675",
+   "Q6585139"
+  ]
+ },
+ {
+  "qid": "Q2275694",
+  "title_ru": null,
+  "title_orig": "The Dumb Waiter",
+  "author_qid": "Q41042",
+  "author": "Гарольд Пинтер",
+  "year": null,
+  "sitelinks": 9,
+  "reason": "author",
+  "genres": [
+   "Q859369"
+  ]
+ },
+ {
+  "qid": "Q2044131",
+  "title_ru": "Наёмный убийца",
+  "title_orig": "A Gun for Sale",
+  "author_qid": "Q128560",
+  "author": "Грэм Грин",
+  "year": 1936,
+  "sitelinks": 9,
+  "reason": "author",
+  "genres": [
+   "Q5937792"
+  ]
+ },
+ {
+  "qid": "Q11097398",
+  "title_ru": null,
+  "title_orig": "The Human Factor",
+  "author_qid": "Q128560",
+  "author": "Грэм Грин",
+  "year": 1978,
+  "sitelinks": 9,
+  "reason": "author",
+  "genres": [
+   "Q20664331"
+  ]
+ },
+ {
+  "qid": "Q7774542",
+  "title_ru": "Белый павлин (роман)",
+  "title_orig": "The White Peacock",
+  "author_qid": "Q34970",
+  "author": "Дэвид Герберт Лоуренс",
+  "year": 1911,
+  "sitelinks": 9,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q1931970",
+  "title_ru": "Тайна бродячего цирка",
+  "title_orig": "Five Go Off in a Caravan",
+  "author_qid": "Q192069",
+  "author": "Энид Мэри Блайтон",
+  "year": 1946,
+  "sitelinks": 9,
+  "reason": "author",
+  "genres": [
+   "Q111984153",
+   "Q21802675",
+   "Q6585139"
+  ]
+ },
+ {
+  "qid": "Q2069241",
+  "title_ru": "Тайна старого подземелья",
+  "title_orig": "Five Run Away Together",
+  "author_qid": "Q192069",
+  "author": "Энид Мэри Блайтон",
+  "year": 1944,
+  "sitelinks": 9,
+  "reason": "author",
+  "genres": [
+   "Q111984153",
+   "Q21802675",
+   "Q6585139"
+  ]
+ },
+ {
+  "qid": "Q3278536",
+  "title_ru": null,
+  "title_orig": "Five on a Hike Together",
+  "author_qid": "Q192069",
+  "author": "Энид Мэри Блайтон",
+  "year": 1951,
+  "sitelinks": 9,
+  "reason": "author",
+  "genres": [
+   "Q21802675",
+   "Q6585139"
+  ]
+ },
+ {
+  "qid": "Q3187145",
+  "title_ru": "И после многих вёсен",
+  "title_orig": "After Many a Summer",
+  "author_qid": "Q81447",
+  "author": "Олдос Хаксли",
+  "year": 1939,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": [
+   "Q2016518",
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q1616684",
+  "title_ru": null,
+  "title_orig": "The Years",
+  "author_qid": "Q40909",
+  "author": "Вирджиния Вулф",
+  "year": 1937,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5575842",
+  "title_ru": "Бог создал целые числа",
+  "title_orig": "God Created the Integers",
+  "author_qid": "Q17714",
+  "author": "Стивен Хокинг",
+  "year": 2005,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7745497",
+  "title_ru": "Крупномасштабная структура пространства-времени",
+  "title_orig": "The Large Scale Structure of Space-Time",
+  "author_qid": "Q17714",
+  "author": "Стивен Хокинг",
+  "year": 1973,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": [
+   "Q12042160"
+  ]
+ },
+ {
+  "qid": "Q652890",
+  "title_ru": "A Spaniard In The Works",
+  "title_orig": "A Spaniard in the Works",
+  "author_qid": "Q1203",
+  "author": "Джон Леннон",
+  "year": 1965,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": [
+   "Q1384425"
+  ]
+ },
+ {
+  "qid": "Q2251594",
+  "title_ru": "Под деревом зелёным, или Меллстокский хор",
+  "title_orig": "Under the Greenwood Tree",
+  "author_qid": "Q132805",
+  "author": "Томас Харди",
+  "year": 1872,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4526457",
+  "title_ru": "Шпиль",
+  "title_orig": "The Spire",
+  "author_qid": "Q44183",
+  "author": "Уильям Голдинг",
+  "year": 1964,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q2930412",
+  "title_ru": null,
+  "title_orig": "Old Times",
+  "author_qid": "Q41042",
+  "author": "Гарольд Пинтер",
+  "year": null,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3226375",
+  "title_ru": null,
+  "title_orig": "The Homecoming",
+  "author_qid": "Q41042",
+  "author": "Гарольд Пинтер",
+  "year": null,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3342427",
+  "title_ru": "На безлюдье",
+  "title_orig": "No Man's Land",
+  "author_qid": "Q41042",
+  "author": "Гарольд Пинтер",
+  "year": null,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q2061344",
+  "title_ru": "Монсеньор Кихот",
+  "title_orig": "Monsignor Quixote",
+  "author_qid": "Q128560",
+  "author": "Грэм Грин",
+  "year": 1982,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": [
+   "Q1128018",
+   "Q2561390"
+  ]
+ },
+ {
+  "qid": "Q1885794",
+  "title_ru": null,
+  "title_orig": "Five Go to Smuggler's Top",
+  "author_qid": "Q192069",
+  "author": "Энид Мэри Блайтон",
+  "year": 1945,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": [
+   "Q111984153",
+   "Q21802675",
+   "Q6585139"
+  ]
+ },
+ {
+  "qid": "Q2034080",
+  "title_ru": "Тайна Совиного Гнезда",
+  "title_orig": "Five Get Into Trouble",
+  "author_qid": "Q192069",
+  "author": "Энид Мэри Блайтон",
+  "year": 1949,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": [
+   "Q1233720",
+   "Q21802675",
+   "Q6585139"
+  ]
+ },
+ {
+  "qid": "Q5455950",
+  "title_ru": null,
+  "title_orig": "Five Go Down to the Sea",
+  "author_qid": "Q192069",
+  "author": "Энид Мэри Блайтон",
+  "year": 1953,
+  "sitelinks": 8,
+  "reason": "author",
+  "genres": [
+   "Q21802675",
+   "Q6585139"
+  ]
+ },
+ {
+  "qid": "Q4329107",
+  "title_ru": "Обезьяна и сущность",
+  "title_orig": "Ape and Essence",
+  "author_qid": "Q81447",
+  "author": "Олдос Хаксли",
+  "year": 1948,
+  "sitelinks": 7,
+  "reason": "author",
+  "genres": [
+   "Q24925"
+  ]
+ },
+ {
+  "qid": "Q4774579",
+  "title_ru": "Шутовской хоровод",
+  "title_orig": "Antic Hay",
+  "author_qid": "Q81447",
+  "author": "Олдос Хаксли",
+  "year": 1923,
+  "sitelinks": 7,
+  "reason": "author",
+  "genres": [
+   "Q2561390"
+  ]
+ },
+ {
+  "qid": "Q5187582",
+  "title_ru": "Жёлтый Кром",
+  "title_orig": "Crome Yellow",
+  "author_qid": "Q81447",
+  "author": "Олдос Хаксли",
+  "year": 1921,
+  "sitelinks": 7,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7753287",
+  "title_ru": "Природа пространства и времени",
+  "title_orig": "The Nature of Space and Time",
+  "author_qid": "Q17714",
+  "author": "Стивен Хокинг",
+  "year": 1996,
+  "sitelinks": 7,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q74480",
+  "title_ru": null,
+  "title_orig": "The Incredulity of Father Brown",
+  "author_qid": "Q183167",
+  "author": "Гилберт Кит Честертон",
+  "year": 1926,
+  "sitelinks": 7,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4508487",
+  "title_ru": "Человек, который знал слишком много",
+  "title_orig": "The Man Who Knew Too Much",
+  "author_qid": "Q183167",
+  "author": "Гилберт Кит Честертон",
+  "year": 1922,
+  "sitelinks": 7,
+  "reason": "author",
+  "genres": [
+   "Q186424"
+  ]
+ },
+ {
+  "qid": "Q2254480",
+  "title_ru": "В краю лесов",
+  "title_orig": "The Woodlanders",
+  "author_qid": "Q132805",
+  "author": "Томас Харди",
+  "year": 1887,
+  "sitelinks": 7,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q2931240",
+  "title_ru": null,
+  "title_orig": "A Pair of Blue Eyes",
+  "author_qid": "Q132805",
+  "author": "Томас Харди",
+  "year": 1873,
+  "sitelinks": 7,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3201743",
+  "title_ru": null,
+  "title_orig": "The Lover",
+  "author_qid": "Q41042",
+  "author": "Гарольд Пинтер",
+  "year": null,
+  "sitelinks": 7,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q1955781",
+  "title_ru": "Стамбульский экспресс",
+  "title_orig": "Stamboul Train",
+  "author_qid": "Q128560",
+  "author": "Грэм Грин",
+  "year": 1932,
+  "sitelinks": 7,
+  "reason": "author",
+  "genres": [
+   "Q182015"
+  ]
+ },
+ {
+  "qid": "Q5455910",
+  "title_ru": null,
+  "title_orig": "Five Fall Into Adventure",
+  "author_qid": "Q192069",
+  "author": "Энид Мэри Блайтон",
+  "year": 1950,
+  "sitelinks": 7,
+  "reason": "author",
+  "genres": [
+   "Q131539",
+   "Q21802675",
+   "Q6585139"
+  ]
+ },
+ {
+  "qid": "Q5455951",
+  "title_ru": null,
+  "title_orig": "Five Go to Billycock Hill",
+  "author_qid": "Q192069",
+  "author": "Энид Мэри Блайтон",
+  "year": 1957,
+  "sitelinks": 7,
+  "reason": "author",
+  "genres": [
+   "Q21802675",
+   "Q6585139"
+  ]
+ },
+ {
+  "qid": "Q902581",
+  "title_ru": "Brave New World Revisited",
+  "title_orig": "Brave New World Revisited",
+  "author_qid": "Q81447",
+  "author": "Олдос Хаксли",
+  "year": 1958,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": [
+   "Q35760"
+  ]
+ },
+ {
+  "qid": "Q5422772",
+  "title_ru": "Слепец в Газе",
+  "title_orig": "Eyeless in Gaza",
+  "author_qid": "Q81447",
+  "author": "Олдос Хаксли",
+  "year": 1936,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": [
+   "Q2016518",
+   "Q286328"
+  ]
+ },
+ {
+  "qid": "Q18624264",
+  "title_ru": null,
+  "title_orig": "Freshwater",
+  "author_qid": "Q40909",
+  "author": "Вирджиния Вулф",
+  "year": null,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": [
+   "Q40831"
+  ]
+ },
+ {
+  "qid": "Q5546674",
+  "title_ru": "Джордж и Большой взрыв",
+  "title_orig": "George and the Big Bang",
+  "author_qid": "Q17714",
+  "author": "Стивен Хокинг",
+  "year": 2011,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7715453",
+  "title_ru": null,
+  "title_orig": "The Ballad of the White Horse",
+  "author_qid": "Q183167",
+  "author": "Гилберт Кит Честертон",
+  "year": null,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q74483",
+  "title_ru": "Мудрость отца Брауна",
+  "title_orig": "The Wisdom of Father Brown",
+  "author_qid": "Q183167",
+  "author": "Гилберт Кит Честертон",
+  "year": 1914,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5738287",
+  "title_ru": null,
+  "title_orig": "Heretics",
+  "author_qid": "Q183167",
+  "author": "Гилберт Кит Честертон",
+  "year": 1905,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": [
+   "Q35760"
+  ]
+ },
+ {
+  "qid": "Q6527319",
+  "title_ru": null,
+  "title_orig": "Lepanto",
+  "author_qid": "Q183167",
+  "author": "Гилберт Кит Честертон",
+  "year": 1915,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7734598",
+  "title_ru": "Перелётный кабак",
+  "title_orig": "The Flying Inn",
+  "author_qid": "Q183167",
+  "author": "Гилберт Кит Честертон",
+  "year": 1914,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": [
+   "Q2254211",
+   "Q24925",
+   "Q9326077"
+  ]
+ },
+ {
+  "qid": "Q2288667",
+  "title_ru": null,
+  "title_orig": "The Fiddler of the Reels",
+  "author_qid": "Q132805",
+  "author": "Томас Харди",
+  "year": 1893,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q2363473",
+  "title_ru": null,
+  "title_orig": "The Trumpet-Major",
+  "author_qid": "Q132805",
+  "author": "Томас Харди",
+  "year": 1880,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": [
+   "Q136472"
+  ]
+ },
+ {
+  "qid": "Q755441",
+  "title_ru": "Воришка Мартин",
+  "title_orig": "Pincher Martin",
+  "author_qid": "Q44183",
+  "author": "Уильям Голдинг",
+  "year": 1956,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": [
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q2905016",
+  "title_ru": null,
+  "title_orig": "The Room",
+  "author_qid": "Q41042",
+  "author": "Гарольд Пинтер",
+  "year": null,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": [
+   "Q25372"
+  ]
+ },
+ {
+  "qid": "Q4655688",
+  "title_ru": "Ценой потери",
+  "title_orig": "A Burnt-Out Case",
+  "author_qid": "Q128560",
+  "author": "Грэм Грин",
+  "year": 1960,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": [
+   "Q80930"
+  ]
+ },
+ {
+  "qid": "Q7772804",
+  "title_ru": null,
+  "title_orig": "The Virgin and the Gypsy",
+  "author_qid": "Q34970",
+  "author": "Дэвид Герберт Лоуренс",
+  "year": 1930,
+  "sitelinks": 6,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3814864",
+  "title_ru": null,
+  "title_orig": "Kew Gardens",
+  "author_qid": "Q40909",
+  "author": "Вирджиния Вулф",
+  "year": 1919,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3792823",
+  "title_ru": "Наполеон из Ноттинг-Хилла",
+  "title_orig": "The Napoleon of Notting Hill",
+  "author_qid": "Q183167",
+  "author": "Гилберт Кит Честертон",
+  "year": null,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": [
+   "Q15062348",
+   "Q2254211"
+  ]
+ },
+ {
+  "qid": "Q2866503",
+  "title_ru": null,
+  "title_orig": "Ashes to Ashes",
+  "author_qid": "Q41042",
+  "author": "Гарольд Пинтер",
+  "year": 1996,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q2680359",
+  "title_ru": null,
+  "title_orig": "The Escaped Cock",
+  "author_qid": "Q34970",
+  "author": "Дэвид Герберт Лоуренс",
+  "year": 1929,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q3823831",
+  "title_ru": "Пропавшая девушка",
+  "title_orig": "The Lost Girl",
+  "author_qid": "Q34970",
+  "author": "Дэвид Герберт Лоуренс",
+  "year": 1920,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4661765",
+  "title_ru": null,
+  "title_orig": "Aaron's Rod",
+  "author_qid": "Q34970",
+  "author": "Дэвид Герберт Лоуренс",
+  "year": 1922,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": [
+   "Q44563"
+  ]
+ },
+ {
+  "qid": "Q6362515",
+  "title_ru": null,
+  "title_orig": "Kangaroo",
+  "author_qid": "Q34970",
+  "author": "Дэвид Герберт Лоуренс",
+  "year": 1923,
+  "sitelinks": 5,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q28859324",
+  "title_ru": null,
+  "title_orig": "George and the Blue Moon",
+  "author_qid": "Q17714",
+  "author": "Стивен Хокинг",
+  "year": 2016,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7538155",
+  "title_ru": null,
+  "title_orig": "Skywriting by Word of Mouth",
+  "author_qid": "Q1203",
+  "author": "Джон Леннон",
+  "year": 1986,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": [
+   "Q1384425"
+  ]
+ },
+ {
+  "qid": "Q3937279",
+  "title_ru": "Ритуалы плавания",
+  "title_orig": "Rites of Passage",
+  "author_qid": "Q44183",
+  "author": "Уильям Голдинг",
+  "year": 1980,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4411133",
+  "title_ru": "Свободное падение",
+  "title_orig": "Free Fall",
+  "author_qid": "Q44183",
+  "author": "Уильям Голдинг",
+  "year": 1959,
+  "sitelinks": 4,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q1198969",
+  "title_ru": "Зафод играет чисто",
+  "title_orig": "Young Zaphod Plays It Safe",
+  "author_qid": "Q42",
+  "author": "Дуглас Адамс",
+  "year": 1986,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": [
+   "Q24925",
+   "Q761469"
+  ]
+ },
+ {
+  "qid": "Q16385926",
+  "title_ru": "Гармония: новый взгляд на наш мир",
+  "title_orig": "Harmony: A New Way of Looking at Our World",
+  "author_qid": "Q43274",
+  "author": "Карл III",
+  "year": 2010,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q17027557",
+  "title_ru": null,
+  "title_orig": "A Vision of Britain: A Personal View of Architecture",
+  "author_qid": "Q43274",
+  "author": "Карл III",
+  "year": 1989,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4363253",
+  "title_ru": "Пирамида",
+  "title_orig": "The Pyramid",
+  "author_qid": "Q44183",
+  "author": "Уильям Голдинг",
+  "year": 1967,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5381418",
+  "title_ru": "Чрезвычайный посол",
+  "title_orig": "Envoy Extraordinary",
+  "author_qid": "Q44183",
+  "author": "Уильям Голдинг",
+  "year": 1956,
+  "sitelinks": 3,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q28406292",
+  "title_ru": null,
+  "title_orig": "The Dreams That Stuff Is Made of: The Most Astounding Papers of Quantum Physics and How They Shook the Scientific World",
+  "author_qid": "Q17714",
+  "author": "Стивен Хокинг",
+  "year": 2011,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4456426",
+  "title_ru": "Тесное соседство",
+  "title_orig": "Close Quarters",
+  "author_qid": "Q44183",
+  "author": "Уильям Голдинг",
+  "year": null,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q28939783",
+  "title_ru": null,
+  "title_orig": "Leading: Learning from Life and My Years at Manchester United",
+  "author_qid": "Q44980",
+  "author": "Алекс Фергюсон",
+  "year": 2015,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q104549191",
+  "title_ru": null,
+  "title_orig": "Boy Scouts and What They Do",
+  "author_qid": "Q12665",
+  "author": "Роберт Баден-Пауэлл",
+  "year": 1913,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q137637222",
+  "title_ru": null,
+  "title_orig": "Some African Highways",
+  "author_qid": "Q12665",
+  "author": "Роберт Баден-Пауэлл",
+  "year": 1908,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7991313",
+  "title_ru": null,
+  "title_orig": "What Mad Pursuit: A Personal View of Scientific Discovery",
+  "author_qid": "Q123280",
+  "author": "Фрэнсис Крик",
+  "year": 1988,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7758404",
+  "title_ru": "Частная жизнь Чингисхана",
+  "title_orig": "The Private Life of Genghis Khan",
+  "author_qid": "Q42",
+  "author": "Дуглас Адамс",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7768652",
+  "title_ru": null,
+  "title_orig": "The Theory of Everything",
+  "author_qid": "Q17714",
+  "author": "Стивен Хокинг",
+  "year": 2002,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7716128",
+  "title_ru": null,
+  "title_orig": "The Beatles Illustrated Lyrics",
+  "author_qid": "Q1203",
+  "author": "Джон Леннон",
+  "year": 1969,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q116973522",
+  "title_ru": null,
+  "title_orig": "Climate Change",
+  "author_qid": "Q43274",
+  "author": "Карл III",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q5098261"
+  ]
+ },
+ {
+  "qid": "Q125309500",
+  "title_ru": null,
+  "title_orig": "al-Amīr Charles yataḥaddath",
+  "author_qid": "Q43274",
+  "author": "Карл III",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7754877",
+  "title_ru": null,
+  "title_orig": "The Old Man of Lochnagar",
+  "author_qid": "Q43274",
+  "author": "Карл III",
+  "year": 1980,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5135027",
+  "title_ru": null,
+  "title_orig": "Clonk Clonk",
+  "author_qid": "Q44183",
+  "author": "Уильям Голдинг",
+  "year": 1971,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q1196408"
+  ]
+ },
+ {
+  "qid": "Q108936332",
+  "title_ru": null,
+  "title_orig": "Lord of the Flies (theatre play)",
+  "author_qid": "Q44183",
+  "author": "Уильям Голдинг",
+  "year": 2014,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q16257010",
+  "title_ru": null,
+  "title_orig": "Alex Ferguson: My Autobiography",
+  "author_qid": "Q44980",
+  "author": "Алекс Фергюсон",
+  "year": 2013,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q4184"
+  ]
+ },
+ {
+  "qid": "Q62092387",
+  "title_ru": null,
+  "title_orig": "Principia Mathematica I",
+  "author_qid": "Q183372",
+  "author": "Альфред Норт Уайтхед",
+  "year": 1910,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q1715890",
+  "title_ru": null,
+  "title_orig": "Religion in the Making",
+  "author_qid": "Q183372",
+  "author": "Альфред Норт Уайтхед",
+  "year": 1926,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q104665338",
+  "title_ru": null,
+  "title_orig": "A Life on Our Planet",
+  "author_qid": "Q183337",
+  "author": "Дэвид Аттенборо",
+  "year": null,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5160043",
+  "title_ru": null,
+  "title_orig": "Confessions of an Actor",
+  "author_qid": "Q55245",
+  "author": "Лоренс Оливье",
+  "year": 1982,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q4184"
+  ]
+ },
+ {
+  "qid": "Q7090886",
+  "title_ru": null,
+  "title_orig": "On Acting",
+  "author_qid": "Q55245",
+  "author": "Лоренс Оливье",
+  "year": 1986,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q5887913",
+  "title_ru": null,
+  "title_orig": "Home: A Memoir of My Early Years",
+  "author_qid": "Q161819",
+  "author": "Джули Эндрюс",
+  "year": 2008,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7746259",
+  "title_ru": null,
+  "title_orig": "The Last of the Really Great Whangdoodles",
+  "author_qid": "Q161819",
+  "author": "Джули Эндрюс",
+  "year": 1974,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q132311"
+  ]
+ },
+ {
+  "qid": "Q137363556",
+  "title_ru": null,
+  "title_orig": "No Flies on Frank",
+  "author_qid": "Q1203",
+  "author": "Джон Леннон",
+  "year": null,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": [
+   "Q16575965"
+  ]
+ },
+ {
+  "qid": "Q62092410",
+  "title_ru": null,
+  "title_orig": "Principia Mathematica II",
+  "author_qid": "Q183372",
+  "author": "Альфред Норт Уайтхед",
+  "year": 1912,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q62092422",
+  "title_ru": null,
+  "title_orig": "Principia Mathematica III",
+  "author_qid": "Q183372",
+  "author": "Альфред Норт Уайтхед",
+  "year": 1913,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q111801890",
+  "title_ru": null,
+  "title_orig": "Knights of Madness",
+  "author_qid": "Q177984",
+  "author": "Питер Селлерс",
+  "year": 1998,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q111910181",
+  "title_ru": null,
+  "title_orig": "The Wastrel",
+  "author_qid": "Q177984",
+  "author": "Питер Селлерс",
+  "year": 1963,
+  "sitelinks": 0,
+  "reason": "author",
+  "genres": []
+ }
+]

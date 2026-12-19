@@ -1,0 +1,48 @@
+[
+ {
+  "qid": "Q6010989",
+  "title_ru": null,
+  "title_orig": "In Times Like These",
+  "author_qid": "Q8068403",
+  "author": "Zee Edgell",
+  "year": 1991,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q7733698",
+  "title_ru": null,
+  "title_orig": "The Festival of San Joaquin",
+  "author_qid": "Q8068403",
+  "author": "Zee Edgell",
+  "year": 1997,
+  "sitelinks": 2,
+  "reason": "author",
+  "genres": []
+ },
+ {
+  "qid": "Q4881572",
+  "title_ru": null,
+  "title_orig": "Beka Lamb",
+  "author_qid": "Q8068403",
+  "author": "Zee Edgell",
+  "year": 1982,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": [
+   "Q1196408"
+  ]
+ },
+ {
+  "qid": "Q16966493",
+  "title_ru": null,
+  "title_orig": "Time and the River",
+  "author_qid": "Q8068403",
+  "author": "Zee Edgell",
+  "year": 2007,
+  "sitelinks": 1,
+  "reason": "author",
+  "genres": []
+ }
+]
