@@ -20,8 +20,11 @@
 
 from __future__ import annotations
 
+import json
 import sys
 import time
+from datetime import datetime
+from pathlib import Path
 
 import requests
 
@@ -71,20 +74,65 @@ SELECT ?book ?bookTitle ?writer ?sitelinks ?year WHERE {{
 """
 
 
-def _query(sparql: str) -> list[dict]:
-    """Запрос к Wikidata с повторами при временных ошибках."""
+# Формат JSON Lines, одна запись на попытку запроса.
+LOG_PATH = Path(__file__).resolve().parent / "data" / "_work" / "wikidata_log.jsonl"
+
+
+def _log(record: dict) -> None:
+    """Одна строка JSON на каждую попытку запроса. Ошибка записи лога не должна ломать выгрузку."""
+    try:
+        LOG_PATH.parent.mkdir(parents=True, exist_ok=True)
+        record["ts"] = datetime.now().isoformat(timespec="seconds")
+        with LOG_PATH.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(record, ensure_ascii=False) + "\n")
+    except OSError:
+        pass
+
+
+def _query(sparql: str, label: str = "") -> list[dict]:
+    """Запрос к Wikidata с повторами. Каждая попытка пишется в data/_work/wikidata_log.jsonl.
+
+    label - короткое имя операции для лога (например, 'genre_count').
+    """
     delay = RETRY_BASE_SEC
+    head = " ".join(sparql.split())[:120]
     for attempt in range(1, RETRIES + 1):
-        response = requests.get(
-            WIKIDATA_ENDPOINT,
-            params={"query": sparql, "format": "json"},
-            headers={"User-Agent": USER_AGENT, "Accept": "application/sparql-results+json"},
-            timeout=TIMEOUT_SEC,
-        )
-        if response.status_code not in RETRY_STATUSES or attempt == RETRIES:
-            response.raise_for_status()
+        base = {"label": label, "attempt": attempt, "query_head": head}
+        t0 = time.time()
+        try:
+            response = requests.get(
+                WIKIDATA_ENDPOINT,
+                params={"query": sparql, "format": "json"},
+                headers={"User-Agent": USER_AGENT, "Accept": "application/sparql-results+json"},
+                timeout=TIMEOUT_SEC,
+            )
+        except requests.RequestException as exc:
+            # Обрыв, сброс соединения, таймаут чтения: временные, повторяем.
+            _log({**base, "result": "network", "error": type(exc).__name__,
+                  "detail": str(exc)[:300], "sec": round(time.time() - t0, 1)})
+            if attempt == RETRIES:
+                raise
+            time.sleep(delay)
+            delay *= 2
+            continue
+
+        sec = round(time.time() - t0, 1)
+        if response.status_code == 200:
+            _log({**base, "result": "ok", "status": 200, "sec": sec})
             return response.json()["results"]["bindings"]
-        time.sleep(delay)
+
+        retry_after = response.headers.get("Retry-After", "")
+        # Тело ответа Wikidata при 500/504 часто содержит текст про таймаут: сохраняем его.
+        _log({**base, "result": "http", "status": response.status_code, "sec": sec,
+              "retry_after": retry_after, "body": response.text[:300]})
+        # 500 с текстом SPARQL-QUERY - ошибка выполнения запроса (чаще всего таймаут 60 с).
+        # Она детерминирована: повтор того же запроса даёт то же самое, поэтому не повторяем.
+        query_failed = response.status_code == 500 and "SPARQL-QUERY" in response.text
+        if query_failed or response.status_code not in RETRY_STATUSES or attempt == RETRIES:
+            response.raise_for_status()
+        # Если сервер сказал Retry-After, ждём не меньше его, иначе - обычную паузу.
+        wait = max(delay, float(retry_after)) if retry_after.isdigit() else delay
+        time.sleep(wait)
         delay *= 2
     raise RuntimeError("недостижимо: цикл всегда возвращает или бросает")
 

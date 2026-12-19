@@ -62,12 +62,70 @@ def random_entry() -> dict:
     """Случайная страна или надкатегория с одинаковой вероятностью для каждой."""
     with _connect(CATALOG_DB) as conn:
         rows = conn.execute(
-            "SELECT id, name, type FROM items "
+            "SELECT id, name, type, iso_alpha2 FROM items "
             "WHERE type IN ('country', 'transnational')"
         ).fetchall()
     if not rows:
         raise RuntimeError("В catalog.db нет стран и надкатегорий. Запустите deploy_db.py.")
     return dict(random.choice(rows))
+
+
+def count_books(iso: str) -> int:
+    """Сколько книг в пуле страны. Надкатегории и страны без книг дают 0."""
+    if not iso:
+        return 0
+    with _connect(CATALOG_DB) as conn:
+        row = conn.execute(
+            "SELECT COUNT(*) AS n FROM book_countries WHERE iso_alpha2 = ?", (iso,)
+        ).fetchone()
+    return row["n"]
+
+
+def random_books(iso: str, k: int = 20) -> list[dict]:
+    """До k случайных книг из пула страны. Пустой список, если книг нет.
+
+    Формат элемента совпадает с find_books в app.py. Жанры приходят списком
+    названий через поле genres: для показа в app.py они не нужны, но нужны для
+    порога «больше 20 книг» и группировки (это шаг 3).
+    """
+    if not iso or k <= 0:
+        return []
+    with _connect(CATALOG_DB) as conn:
+        rows = conn.execute(
+            """
+            SELECT b.qid, b.title_ru, b.title_orig, b.author, b.year,
+                   (SELECT GROUP_CONCAT(g.name_ru, '|')
+                      FROM book_genres bg
+                      JOIN genres g ON g.qid = bg.genre_qid
+                     WHERE bg.book_qid = b.qid) AS genres
+            FROM book_countries bc
+            JOIN books b ON b.qid = bc.book_qid
+            WHERE bc.iso_alpha2 = ?
+            ORDER BY RANDOM()
+            LIMIT ?
+            """,
+            (iso, k),
+        ).fetchall()
+    return [_book_row_to_dict(r) for r in rows]
+
+
+def _book_row_to_dict(row: sqlite3.Row) -> dict:
+    title_ru = row["title_ru"]
+    title_orig = row["title_orig"]
+    if title_ru and title_ru != title_orig:
+        display = f"{title_ru} ({title_orig})"
+    else:
+        display = title_orig
+    return {
+        "title_display": display,
+        "title_ru": title_ru,
+        "title_orig": title_orig,
+        "author": row["author"],
+        "year": row["year"],
+        "genre": None,  # выбор жанра в app.py появится на шаге 3
+        "genres": row["genres"].split("|") if row["genres"] else [],
+        "source": "wikidata",
+    }
 
 
 def get_item_name(item_id: str) -> str | None:
